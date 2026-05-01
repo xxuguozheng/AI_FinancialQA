@@ -1,0 +1,1054 @@
+2026-04-19 14:07:20,237 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 14:07:20,237 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 14:07:20
+2026-04-19 14:07:20,238 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 14536
+2026-04-19 14:07:20,238 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 14:07:20,238 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 14:07:48,026 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-19 14:07:48,058 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 公司目前的运营状况如何？
+2026-04-19 14:08:01,079 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-19 14:08:01,079 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:08:01,081 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-19 14:08:01,237 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 14:08:01,238 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1002
+2026-04-19 14:08:05,108 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-19 14:08:05,109 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:08:05,110 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-19 14:08:05,358 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 14:08:05,359 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-04
+2026-04-19 14:08:16,052 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 14:08:16,052 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:08:16,053 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 14:08:16,888 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 14:08:16,888 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 14:08:22,487 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-19 14:08:22,487 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1002', 'month': '2025-04'}
+2026-04-19 14:08:22,489 - agent - WARNING - agent_tools.py:166 - [fetch_external_data]未能检索到用户：1002在2025-04的运营数据
+2026-04-19 14:08:22,489 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-19 14:08:22,490 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 14:08:22,490 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 14:08:34,606 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-19 14:08:34,606 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营状况评估的关键指标和分析方法'}
+2026-04-19 14:08:39,936 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-19 14:08:46,777 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 14:08:46,777 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营状况评估的关键指标包括：营业收入（2025年Q1达1.2亿元，同比增长15.3%）、净利润（2,100万元，同比增长22.5%）、市场份额（提升2.3个百分点）、区域收入表现（华东占比42.5%，西南增长最快达31.8%）、供应链指标（库存周转率8次/年，平均采购周期15天）、客户服务指标（客户满意度95%，问题解决率98%）以及人力资源相关数据。分析方法主要基于同比与环比增长比较、各业务板块及区域业绩拆解、成本与效率指标监控。
+2026-04-19 14:09:56,754 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-19 14:13:11,240 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 科技行业有什么最新动态？
+2026-04-19 14:11:24,669 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-19 14:13:11,251 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 科技行业有什么最新动态？
+2026-04-19 14:14:50,827 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 14:14:50,827 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 14:14:50
+2026-04-19 14:14:50,827 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 18420
+2026-04-19 14:14:50,828 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 14:14:50,828 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 14:15:03,452 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 14:15:03,452 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 科技行业有什么最新动态？
+2026-04-19 14:15:08,952 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-19 14:15:08,952 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技'}
+2026-04-19 14:15:08,953 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-19 14:15:12,912 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 14:15:12,912 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业资讯】
+1. 人工智能技术在企业中的应用率达到65%，同比增长25%。
+2. 云计算市场规模突破3000亿元，年增长率达到35%。
+3. 5G技术在工业互联网中的应用案例超过1000个。
+4. 半导体行业投资增长20%，主要集中在先进制程领域。
+2026-04-19 14:15:53,031 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 14:15:53,031 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 公司目前的运营状况如何？
+2026-04-19 14:15:59,466 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-19 14:15:59,466 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:15:59,467 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-19 14:15:59,622 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 14:15:59,623 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1003
+2026-04-19 14:16:00,974 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-19 14:16:00,974 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:16:00,974 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-19 14:16:01,223 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 14:16:01,223 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-02
+2026-04-19 14:16:03,357 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 14:16:03,357 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:16:03,357 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 14:16:04,189 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 14:16:04,189 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 14:16:06,040 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-19 14:16:06,040 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1003', 'month': '2025-02'}
+2026-04-19 14:16:06,041 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-19 14:16:07,738 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 14:16:07,738 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {"特征": "市场份额", "效率": "58%", "耗材": "高", "对比": "行业排名第七"}
+2026-04-19 14:16:36,710 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 14:16:36,710 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 公司目前的运营状况如何？
+2026-04-19 14:16:41,410 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-19 14:16:41,410 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:16:41,411 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-19 14:16:41,658 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 14:16:41,659 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-04
+2026-04-19 14:16:46,396 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-19 14:16:46,396 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 14:16:46,396 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-19 14:16:46,551 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 14:16:46,552 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1006
+2026-04-19 14:16:51,961 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-19 14:16:51,961 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1006', 'month': '2025-04'}
+2026-04-19 14:16:51,962 - agent - WARNING - agent_tools.py:166 - [fetch_external_data]未能检索到用户：1006在2025-04的运营数据
+2026-04-19 14:16:51,962 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-19 14:16:51,963 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 14:16:51,963 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 14:16:57,327 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-19 14:16:57,327 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'overall_performance', 'period': '2025-Q2'}
+2026-04-19 14:16:57,328 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-19 14:16:58,471 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 14:16:58,471 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到overall_performance在2025-Q2的运营数据
+2026-04-19 14:17:01,773 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-19 14:17:01,773 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'revenue', 'period': '2025-04'}
+2026-04-19 14:17:01,774 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-19 14:17:02,545 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有17条消息。
+2026-04-19 14:17:02,546 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到revenue在2025-04的运营数据
+2026-04-19 14:17:05,848 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-19 14:17:05,848 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'profit_margin', 'period': '2025-04'}
+2026-04-19 14:17:05,849 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-19 14:17:06,806 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有19条消息。
+2026-04-19 14:17:06,806 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到profit_margin在2025-04的运营数据
+2026-04-19 15:00:24,384 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:00:24,385 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:00:24
+2026-04-19 15:00:24,385 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 23592
+2026-04-19 15:00:24,385 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:00:24,385 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:04:24,982 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:04:24,983 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:04:24
+2026-04-19 15:04:24,983 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 21052
+2026-04-19 15:04:24,983 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:04:24,983 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:04:48,806 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:04:48,806 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:04:48
+2026-04-19 15:04:48,806 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 22816
+2026-04-19 15:04:48,807 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:04:48,807 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:08:32,103 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:08:32,103 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:08:32
+2026-04-19 15:08:32,104 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 10952
+2026-04-19 15:08:32,104 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:08:32,104 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:08:45,646 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 15:08:45,646 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 工商银行2025-Q2的成本与利润情况？
+2026-04-19 15:09:00,246 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 15:09:00,246 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q2'}
+2026-04-19 15:09:00,248 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 15:09:04,167 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 15:09:04,167 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q2成本与利润】
+净利润：290.10亿元，同比增长2.10%，环比增长1.67%
+营业支出：423.80亿元，同比增长6.00%
+成本收入比：26.35%，同比下降0.95个百分点
+拨备前利润：450.50亿元，同比增长3.15%
+2026-04-19 15:11:38,267 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:11:38,268 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:11:38
+2026-04-19 15:11:38,268 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 3836
+2026-04-19 15:11:38,268 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:11:38,268 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:11:53,695 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 15:11:53,695 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 中国银行2025-Q1的经营营收情况如何？
+2026-04-19 15:12:00,747 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 15:12:00,747 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2025-Q1'}
+2026-04-19 15:12:00,748 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 15:12:04,761 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 15:12:04,761 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【中国银行2025-Q1经营营收】
+营业收入：658.31亿元，同比增长4.48%，环比增长1.5%
+利息净收入：440.71亿元，同比下降1.83%
+非利息收入：217.60亿元，同比增长20.12%
+手续费及佣金净收入：82.24亿元，同比增长7.37%
+2026-04-19 15:12:42,389 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 15:12:42,389 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 金融行业有什么最新动态？
+2026-04-19 15:12:43,908 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_financial_news
+2026-04-19 15:12:43,908 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 15:12:43,909 - agent - INFO - middleware.py:22 - [tool monitor]工具get_financial_news调用成功
+2026-04-19 15:12:52,734 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 15:12:52,734 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【金融行业最新资讯】
+1. 人民银行发布2025年第三季度货币政策执行报告，强调稳健的货币政策要更加精准有效。
+2. 银保监会发布《关于进一步规范银行业金融机构互联网贷款业务的通知》，加强风险管理。
+3. 财政部发布《关于支持小微企业融资有关税收政策的公告》，进一步减轻小微企业融资成本。
+4. 四大行2025年第三季度财报陆续发布，净利润均实现同比增长。
+5. 数字人民币试点范围扩大至全国100个城市，交易规模突破5000亿元。
+6. 银行业绿色信贷规模突破20万亿元，同比增长30%。
+7. 监管部门发布《银行业保险业数字化转型指导意见》，推动金融机构数字化转型。
+2026-04-19 15:34:54,020 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:34:54,020 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:34:54
+2026-04-19 15:34:54,021 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 23208
+2026-04-19 15:34:54,021 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:34:54,021 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:35:44,654 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 15:35:44,654 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成我的财报分析报告
+2026-04-19 15:35:46,505 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_bank_id
+2026-04-19 15:35:46,506 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 15:35:46,506 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-19 15:35:46,506 - agent - INFO - middleware.py:22 - [tool monitor]工具get_bank_id调用成功
+2026-04-19 15:35:46,507 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 15:35:46,507 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-19 15:35:46,755 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有6条消息。
+2026-04-19 15:35:46,755 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-05
+2026-04-19 15:35:48,196 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 15:35:48,196 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 15:35:48,197 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 15:35:49,031 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有8条消息。
+2026-04-19 15:35:49,031 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 15:35:51,082 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 15:35:51,082 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'month': '2025-05'}
+2026-04-19 15:35:51,083 - agent - WARNING - agent_tools.py:243 - [fetch_bank_data]未能检索到银行：ABC在2025-05的运营数据
+2026-04-19 15:35:51,083 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 15:35:51,084 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有10条消息。
+2026-04-19 15:35:51,084 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 15:35:53,221 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-19 15:35:53,221 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '国有银行财报分析报告标准模板和核心指标'}
+2026-04-19 15:35:54,865 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-19 15:35:55,918 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有12条消息。
+2026-04-19 15:35:55,919 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 参考资料中未包含国有银行财报分析报告的标准模板和核心指标相关内容。
+2026-04-19 15:35:57,840 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 15:35:57,840 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q2'}
+2026-04-19 15:35:57,841 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 15:36:01,894 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有14条消息。
+2026-04-19 15:36:01,894 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q2经营营收】
+营业收入：625.80亿元，同比增长3.00%，环比增长0.85%
+利息净收入：412.10亿元，同比下降1.90%
+非利息收入：213.70亿元，同比增长17.05%
+手续费及佣金净收入：77.15亿元，同比增长6.00%
+2026-04-19 15:36:03,700 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 15:36:03,701 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q2'}
+2026-04-19 15:36:03,701 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 15:36:07,632 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有16条消息。
+2026-04-19 15:36:07,633 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q2成本与利润】
+净利润：214.20亿元，同比增长1.75%，环比增长1.78%
+营业支出：343.10亿元，同比增长5.70%
+成本收入比：28.35%，同比下降0.85个百分点
+拨备前利润：328.90亿元，同比增长2.65%
+2026-04-19 15:36:09,883 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_asset_quality
+2026-04-19 15:36:09,883 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q2'}
+2026-04-19 15:36:09,884 - agent - INFO - middleware.py:22 - [tool monitor]工具get_asset_quality调用成功
+2026-04-19 15:36:14,868 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有18条消息。
+2026-04-19 15:36:14,868 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q2资产质量与风控】
+不良贷款率：1.40%，同比下降0.05个百分点，环比下降0.02个百分点
+拨备覆盖率：227.8%，同比提高5.4个百分点，环比提高2.3个百分点
+资本充足率：18.57%，同比提高0.15个百分点，环比提高0.07个百分点
+不良贷款余额：283.40亿元，同比下降2.55%
+2026-04-19 15:36:16,977 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_peer_analysis
+2026-04-19 15:36:16,978 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q2'}
+2026-04-19 15:36:16,978 - agent - INFO - middleware.py:22 - [tool monitor]工具get_peer_analysis调用成功
+2026-04-19 15:36:22,490 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有20条消息。
+2026-04-19 15:36:22,491 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q2同业对标与周期分析】
+净息差：1.24%，同比下降15个基点，环比下降1个基点
+资产总额：35,748.40亿元，同比增长9.45%，环比增长1.3%
+存贷比：73.5%，同比提高1.4个百分点，环比提高0.3个百分点
+同业对标：净利润增速在四大行中排名第四，资本充足率稳步提升
+周期分析：银行业资产质量持续改善，风险抵御能力增强
+2026-04-19 15:51:23,870 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:51:23,870 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:51:23
+2026-04-19 15:51:23,870 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 25268
+2026-04-19 15:51:23,870 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:51:23,870 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:54:33,418 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 15:54:33,418 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 15:54:33
+2026-04-19 15:54:33,419 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 11920
+2026-04-19 15:54:33,419 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 15:54:33,419 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 15:54:40,553 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 15:54:40,554 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成25年中国银行的财报分析报告
+2026-04-19 15:54:42,588 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 15:54:42,588 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '生成25年中国银行的财报分析报告'}
+2026-04-19 15:54:42,589 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 15:54:46,790 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 15:54:46,790 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'BOC', 'period': '2025-Q1,2025-Q2,2025-Q3,2025-Q4', 'original_bank': '中国银行', 'original_period': None, 'is_full_year': True}
+2026-04-19 15:54:48,078 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 15:54:48,078 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 15:54:48,079 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 15:54:48,914 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 15:54:48,914 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 15:54:50,876 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 15:54:50,876 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'month': '2025-03'}
+2026-04-19 15:54:50,877 - agent - WARNING - agent_tools.py:322 - [fetch_bank_data]未能检索到银行：BOC在2025-03的运营数据
+2026-04-19 15:54:50,877 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 15:54:50,878 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 15:54:50,878 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 15:54:53,503 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 15:54:53,503 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'month': '2025-06'}
+2026-04-19 15:54:53,504 - agent - WARNING - agent_tools.py:322 - [fetch_bank_data]未能检索到银行：BOC在2025-06的运营数据
+2026-04-19 15:54:53,504 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 15:54:53,505 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 15:54:53,505 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 15:54:55,208 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 15:54:55,208 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'month': '2025-09'}
+2026-04-19 15:54:55,209 - agent - WARNING - agent_tools.py:322 - [fetch_bank_data]未能检索到银行：BOC在2025-09的运营数据
+2026-04-19 15:54:55,209 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 15:54:55,210 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 15:54:55,210 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 15:54:57,408 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 15:54:57,408 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'month': '2025-12'}
+2026-04-19 15:54:57,409 - agent - WARNING - agent_tools.py:322 - [fetch_bank_data]未能检索到银行：BOC在2025-12的运营数据
+2026-04-19 15:54:57,409 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 15:54:57,409 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 15:54:57,410 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 16:01:19,354 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:01:19,354 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:01:19
+2026-04-19 16:01:19,355 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 25452
+2026-04-19 16:01:19,355 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:01:19,355 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:01:35,098 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 16:01:35,099 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成25年中国银行的财报分析报 告
+2026-04-19 16:01:37,290 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 16:01:37,290 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '生成25年中国银行的财报分析报告'}
+2026-04-19 16:01:37,291 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 16:01:41,890 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:01:41,890 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'BOC', 'period': '2025-Q1', 'original_bank': '中国银行', 'original_period': '默认Q1（请指定具体季度）', 'is_full_year': False, 'quarters': ['2025-Q1']}
+2026-04-19 16:01:50,657 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 16:01:50,658 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 16:01:50,658 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 16:01:51,492 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 16:01:51,492 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 16:01:56,091 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-19 16:01:56,091 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '中国银行2025年全年财报分析'}
+2026-04-19 16:02:00,531 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-19 16:02:05,321 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 16:02:05,322 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 中国银行2025年全年财报尚未发布，现有参考资料仅包含预算目标及部分季度运营数据。根据资料，2025年全年营业收入目标为5.5亿元（同比增长22.2%），净利润目标为1亿元（同比增长28.2%），毛利率目标35.0%，净利率目标18.2%。2025年第一季度实际营业收入为1.2亿元，净利润为2,100万元。
+2026-04-19 16:02:10,569 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:02:10,570 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2025-Q1'}
+2026-04-19 16:02:10,571 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:02:14,587 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 16:02:14,587 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【中国银行2025-Q1经营营收】
+营业收入：658.31亿元，同比增长4.48%，环比增长1.5%
+利息净收入：440.71亿元，同比下降1.83%
+非利息收入：217.60亿元，同比增长20.12%
+手续费及佣金净收入：82.24亿元，同比增长7.37%
+2026-04-19 16:02:23,667 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:02:23,668 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2025-Q1'}
+2026-04-19 16:02:23,668 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:02:27,591 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 16:02:27,592 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【中国银行2025-Q1成本与利润】
+净利润：243.02亿元，同比增长2.18%，环比增长0.85%
+营业支出：358.36亿元，同比增长6.14%
+成本收入比：27.84%，同比下降0.93个百分点
+拨备前利润：380.15亿元，同比增长3.25%
+2026-04-19 16:02:31,771 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_asset_quality
+2026-04-19 16:02:31,771 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2025-Q1'}
+2026-04-19 16:02:31,772 - agent - INFO - middleware.py:22 - [tool monitor]工具get_asset_quality调用成功
+2026-04-19 16:02:36,717 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 16:02:36,717 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【中国银行2025-Q1资产质量与风控】
+不良贷款率：1.32%，同比下降0.05个百分点，环比下降0.02个百分点
+拨备覆盖率：235.6%，同比提高5.8个百分点，环比提高1.2个百分点
+资本充足率：18.85%，同比提高0.09个百分点，环比提高0.1个百分点
+不良贷款余额：310.65亿元，同比下降2.15%
+2026-04-19 16:02:40,073 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_peer_analysis
+2026-04-19 16:02:40,074 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2025-Q1'}
+2026-04-19 16:02:40,074 - agent - INFO - middleware.py:22 - [tool monitor]工具get_peer_analysis调用成功
+2026-04-19 16:02:45,572 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有17条消息。
+2026-04-19 16:02:45,572 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【中国银行2025-Q1同业对标与周期分析】
+净息差：1.28%，同比下降14个基点，环比下降2个基点
+资产总额：38,358.08亿元，同比增长9.40%，环比增长2.5%
+存贷比：72.5%，同比提高1.2个百分点，环比提高0.3个百分点
+同业对标：净利润增速在四大行中排名第二，资产质量优于行业平均
+周期分析：银行业进入稳健增长期，息差收窄趋势放缓
+2026-04-19 16:07:58,223 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:07:58,223 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:07:58
+2026-04-19 16:07:58,223 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 10600
+2026-04-19 16:07:58,223 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:07:58,223 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:08:02,220 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt 内容加载成功
+2026-04-19 16:08:14,562 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt 内容加载成功
+2026-04-19 16:08:21,063 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt 内容加载成功
+2026-04-19 16:08:28,371 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt 内容加载成功
+2026-04-19 16:08:33,143 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt 内容加载成功
+2026-04-19 16:08:39,331 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt 内容加载成功
+2026-04-19 16:08:41,986 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt 内容加载成功
+2026-04-19 16:08:47,467 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt 内容加载成功
+2026-04-19 16:16:19,864 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:16:19,864 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:16:19
+2026-04-19 16:16:19,864 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 23264
+2026-04-19 16:16:19,864 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:16:19,864 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:16:19,870 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:16:19,965 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,965 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,966 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,966 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,966 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,967 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,967 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,967 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:19,967 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:16:28,523 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:16:28,528 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,528 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,529 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,529 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,530 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,530 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,531 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,531 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:28,531 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:16:48,544 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:16:48,548 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,549 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,549 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,550 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,550 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,551 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,551 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,551 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:16:48,565 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:16:49,096 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 16:16:49,096 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成24年农业银行的财报分析报告
+2026-04-19 16:16:50,944 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 16:16:50,945 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '生成24年农业银行的财报分析报告'}
+2026-04-19 16:16:50,945 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 16:16:55,546 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:16:55,546 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'ABC', 'period': '2025-Q1', 'original_bank': '农业银行', 'original_period': '默认Q1（请指定具体季度）', 'is_full_year': False, 'quarters': ['2025-Q1']}
+2026-04-19 16:17:04,381 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 16:17:04,382 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 16:17:04,382 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 16:17:05,216 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 16:17:05,217 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 16:17:10,005 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-19 16:17:10,005 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '农业银行2024年全年财报分析'}
+2026-04-19 16:17:12,596 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-19 16:17:14,881 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 16:17:14,881 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 参考资料中未包含农业银行2024年全年财报的具体内容，仅涉及2025年相关经营情况和利润分配信息。根据现有资料，无法对2024年全年财报进行分析。
+2026-04-19 16:17:21,971 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:17:21,971 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2024-Q1'}
+2026-04-19 16:17:21,972 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:17:22,684 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 16:17:22,684 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到ABC在2024-Q1的经营营收数据
+2026-04-19 16:17:25,251 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:17:25,252 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2024-Q2'}
+2026-04-19 16:17:25,252 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:17:25,964 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 16:17:25,964 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到ABC在2024-Q2的经营营收数据
+2026-04-19 16:17:28,294 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:17:28,294 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2024-Q3'}
+2026-04-19 16:17:28,295 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:17:29,005 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 16:17:29,006 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到ABC在2024-Q3的经营营收数据
+2026-04-19 16:17:32,608 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:17:32,608 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2024-Q4'}
+2026-04-19 16:17:32,609 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:17:33,319 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有17条消息。
+2026-04-19 16:17:33,320 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到ABC在2024-Q4的经营营收数据
+2026-04-19 16:17:38,462 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:17:38,465 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,466 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,467 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,467 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,468 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,468 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,469 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,469 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:17:38,469 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:20:58,672 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:20:58,672 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:20:58
+2026-04-19 16:20:58,672 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 6424
+2026-04-19 16:20:58,672 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:20:58,672 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:20:58,678 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:20:58,740 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,741 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,741 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,741 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,742 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,742 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,742 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,743 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:20:58,743 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:21:02,550 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:21:02,554 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,555 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,555 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,556 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,556 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,556 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,557 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,557 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:02,557 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:21:21,062 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:21:21,066 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,067 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,067 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,067 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,068 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,068 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,068 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,069 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:21:21,069 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:21:21,601 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 16:21:21,602 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成23年建设银行的财报分析报告
+2026-04-19 16:21:23,698 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 16:21:23,698 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '生成23年建设银行的财报分析报告'}
+2026-04-19 16:21:23,699 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 16:21:28,301 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:21:28,301 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'CCB', 'period': '2025-Q1', 'original_bank': '建设银行', 'original_period': '默认Q1（请指定具体季度）', 'is_full_year': False, 'quarters': ['2025-Q1']}
+2026-04-19 16:21:42,673 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 16:21:42,674 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 16:21:42,674 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 16:21:43,508 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 16:21:43,508 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 16:21:47,372 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-19 16:21:47,372 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '建设银行2023年全年财报分析'}
+2026-04-19 16:21:49,715 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-19 16:21:51,506 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 16:21:51,506 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 参考资料中未包含建设银行2023年全年财报的相关信息，仅涉及2025年年度报告摘要和2025年半年度报告摘要内容。
+2026-04-19 16:21:58,460 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:21:58,460 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'CCB', 'period': '2023-Q1'}
+2026-04-19 16:21:58,461 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:21:59,172 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 16:21:59,172 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到CCB在2023-Q1的经营营收数据
+2026-04-19 16:22:02,109 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:22:02,109 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'CCB', 'period': '2023-Q1'}
+2026-04-19 16:22:02,110 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:22:02,850 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 16:22:02,851 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到CCB在2023-Q1的成本与利润数据
+2026-04-19 16:22:05,847 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_asset_quality
+2026-04-19 16:22:05,847 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'CCB', 'period': '2023-Q1'}
+2026-04-19 16:22:05,848 - agent - INFO - middleware.py:22 - [tool monitor]工具get_asset_quality调用成功
+2026-04-19 16:22:06,652 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 16:22:06,652 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到CCB在2023-Q1的资产质量与风控数据
+2026-04-19 16:22:10,172 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_peer_analysis
+2026-04-19 16:22:10,172 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'CCB', 'period': '2023-Q1'}
+2026-04-19 16:22:10,173 - agent - INFO - middleware.py:22 - [tool monitor]工具get_peer_analysis调用成功
+2026-04-19 16:22:11,039 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有17条消息。
+2026-04-19 16:22:11,039 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到CCB在2023-Q1的同业对标与周期分析数据
+2026-04-19 16:22:17,958 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 16:22:17,959 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'CCB', 'month': '2023-12'}
+2026-04-19 16:22:17,959 - agent - WARNING - agent_tools.py:345 - [fetch_bank_data]未能检索到银行：CCB在2023-12的运营数据
+2026-04-19 16:22:17,960 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 16:22:17,960 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有19条消息。
+2026-04-19 16:22:17,961 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 16:22:32,770 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:22:32,773 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,774 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,774 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,775 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,776 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,776 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,777 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,777 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:22:32,777 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:23:07,440 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:23:07,445 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,445 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,446 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,446 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,446 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,447 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,447 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,447 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:23:07,448 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:23:08,164 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:23:08,165 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 农业银行2025-Q3的资产质量与风控状况？
+2026-04-19 16:23:13,909 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 16:23:13,910 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '农业银行2025-Q3的资产质量与风控状况？'}
+2026-04-19 16:23:13,911 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 16:23:18,325 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 16:23:18,325 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'ABC', 'period': '2025-Q3', 'original_bank': '农业银行', 'original_period': '2025年Q3', 'is_full_year': False, 'quarters': ['2025-Q3']}
+2026-04-19 16:23:25,050 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_asset_quality
+2026-04-19 16:23:25,050 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q3'}
+2026-04-19 16:23:25,051 - agent - INFO - middleware.py:22 - [tool monitor]工具get_asset_quality调用成功
+2026-04-19 16:23:30,023 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 16:23:30,023 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q3资产质量与风控】
+不良贷款率：1.38%，同比下降0.06个百分点，环比下降0.02个百分点
+拨备覆盖率：230.0%，同比提高5.8个百分点，环比提高2.2个百分点
+资本充足率：18.64%，同比提高0.22个百分点，环比提高0.07个百分点
+不良贷款余额：281.15亿元，同比下降3.25%
+2026-04-19 16:23:35,026 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:23:35,026 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q3'}
+2026-04-19 16:23:35,027 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:23:39,074 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 16:23:39,074 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q3经营营收】
+营业收入：631.15亿元，同比增长3.50%，环比增长0.85%
+利息净收入：413.95亿元，同比下降1.60%
+非利息收入：217.20亿元，同比增长18.30%
+手续费及佣金净收入：78.98亿元，同比增长6.85%
+2026-04-19 16:23:42,063 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:23:42,064 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q3'}
+2026-04-19 16:23:42,064 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:23:45,988 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 16:23:45,989 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q3成本与利润】
+净利润：217.85亿元，同比增长2.00%，环比增长1.71%
+营业支出：345.95亿元，同比增长5.90%
+成本收入比：28.20%，同比下降0.95个百分点
+拨备前利润：332.65亿元，同比增长2.90%
+2026-04-19 16:23:49,643 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_peer_analysis
+2026-04-19 16:23:49,643 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ABC', 'period': '2025-Q3'}
+2026-04-19 16:23:49,644 - agent - INFO - middleware.py:22 - [tool monitor]工具get_peer_analysis调用成功
+2026-04-19 16:23:55,109 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 16:23:55,109 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【农业银行2025-Q3同业对标与周期分析】
+净息差：1.23%，同比下降15个基点，环比下降1个基点
+资产总额：36,227.95亿元，同比增长9.70%，环比增长1.3%
+存贷比：73.8%，同比提高1.5个百分点，环比提高0.3个百分点
+同业对标：净利润增速在四大行中排名第四，拨备覆盖率提升明显
+周期分析：银行业进入高质量发展阶段，转型成效显现
+2026-04-19 16:24:46,502 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:24:46,505 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,506 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,506 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,506 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,507 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,507 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,508 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,508 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:24:46,508 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:29:50,687 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:29:50,688 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:29:50
+2026-04-19 16:29:50,688 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 22900
+2026-04-19 16:29:50,688 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:29:50,688 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:29:50,694 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:29:50,756 - agent - INFO - vector_store.py:50 - [加载知识库]检测到已有MD5记录，向量库已加载过，跳过
+2026-04-19 16:29:50,756 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:29:57,543 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:29:57,547 - agent - INFO - vector_store.py:41 - [加载知识库]向量库已经加载过，跳过
+2026-04-19 16:29:57,547 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:30:01,590 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:30:01,594 - agent - INFO - vector_store.py:41 - [加载知识库]向量库已经加载过，跳过
+2026-04-19 16:30:01,594 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:30:03,318 - agent - INFO - app.py:9 - [项目启动]开始加载向量库...
+2026-04-19 16:30:03,324 - agent - INFO - vector_store.py:41 - [加载知识库]向量库已经加载过，跳过
+2026-04-19 16:30:03,324 - agent - INFO - app.py:12 - [项目启动]向量库加载完成
+2026-04-19 16:32:38,400 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:32:38,401 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:32:38
+2026-04-19 16:32:38,401 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 2140
+2026-04-19 16:32:38,401 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:32:38,401 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:32:38,407 - agent - INFO - app.py:17 - [项目启动]开始加载向量库...
+2026-04-19 16:32:38,474 - agent - DEBUG - vector_store.py:50 - [加载知识库]检测到已有MD5记录，向量库已加载过，跳过
+2026-04-19 16:32:38,474 - agent - INFO - app.py:20 - [项目启动]向量库加载完成
+2026-04-19 16:32:42,944 - agent - INFO - app.py:17 - [项目启动]开始加载向量库...
+2026-04-19 16:32:42,948 - agent - DEBUG - vector_store.py:41 - [加载知识库]向量库已经加载过，跳过
+2026-04-19 16:32:42,948 - agent - INFO - app.py:20 - [项目启动]向量库加载完成
+2026-04-19 16:32:45,523 - agent - INFO - app.py:17 - [项目启动]开始加载向量库...
+2026-04-19 16:32:45,526 - agent - DEBUG - vector_store.py:41 - [加载知识库]向量库已经加载过，跳过
+2026-04-19 16:32:45,526 - agent - INFO - app.py:20 - [项目启动]向量库加载完成
+2026-04-19 16:32:47,798 - agent - INFO - app.py:17 - [项目启动]开始加载向量库...
+2026-04-19 16:32:47,802 - agent - DEBUG - vector_store.py:41 - [加载知识库]向量库已经加载过，跳过
+2026-04-19 16:32:47,802 - agent - INFO - app.py:20 - [项目启动]向量库加载完成
+2026-04-19 16:34:45,082 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:34:45,083 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:34:45
+2026-04-19 16:34:45,083 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 13688
+2026-04-19 16:34:45,083 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:34:45,083 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:34:45,089 - agent - INFO - app.py:17 - [项目启动]开始加载向量库...
+2026-04-19 16:34:45,181 - agent - DEBUG - vector_store.py:50 - [加载知识库]检测到已有MD5记录，向量库已加载过，跳过
+2026-04-19 16:34:45,181 - agent - INFO - app.py:20 - [项目启动]向量库加载完成
+2026-04-19 16:34:48,554 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:34:51,282 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:34:53,757 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:34:56,051 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:35:07,455 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:35:08,109 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 16:35:08,110 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 工商银行2025-Q2的成本与利润情况？
+2026-04-19 16:35:15,215 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:35:15,215 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q2'}
+2026-04-19 16:35:15,216 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:35:19,141 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:35:19,141 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q2成本与利润】
+净利润：290.10亿元，同比增长2.10%，环比增长1.67%
+营业支出：423.80亿元，同比增长6.00%
+成本收入比：26.35%，同比下降0.95个百分点
+拨备前利润：450.50亿元，同比增长3.15%
+2026-04-19 16:35:44,550 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:36:09,421 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:36:09,951 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:36:09,951 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成25年工商银行的财报分析报告
+2026-04-19 16:36:12,981 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 16:36:12,981 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '生成25年工商银行的财报分析报告'}
+2026-04-19 16:36:12,982 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 16:36:17,611 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 16:36:17,611 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'ICBC', 'period': '2025-Q1', 'original_bank': '工商银行', 'original_period': '默认Q1（请指定具体季度）', 'is_full_year': False, 'quarters': ['2025-Q1']}
+2026-04-19 16:36:28,945 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 16:36:28,945 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 16:36:28,946 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 16:36:29,782 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 16:36:29,782 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 16:36:31,933 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-19 16:36:31,933 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '工商银行2025年全年财报分析'}
+2026-04-19 16:36:35,367 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-19 16:36:39,264 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 16:36:39,265 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 根据参考资料，中国工商银行2025年全年财报摘要包含按中国会计准则编制的合并财务数据，以人民币列示，并提供了与2024年、2023年的对比信息，但具体财务指标数值未在提供的资料中显示。详细内容需查阅其在上海证券交易所及官网发布的2025年度报告全文。
+2026-04-19 16:36:46,695 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 16:36:46,695 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'month': '2025-03'}
+2026-04-19 16:36:46,696 - agent - WARNING - agent_tools.py:345 - [fetch_bank_data]未能检索到银行：ICBC在2025-03的运营数据
+2026-04-19 16:36:46,697 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 16:36:46,697 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 16:36:46,697 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 16:36:49,881 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 16:36:49,881 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'month': '2025-06'}
+2026-04-19 16:36:49,881 - agent - WARNING - agent_tools.py:345 - [fetch_bank_data]未能检索到银行：ICBC在2025-06的运营数据
+2026-04-19 16:36:49,881 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 16:36:49,882 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 16:36:49,882 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 16:36:53,424 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:36:53,424 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q1'}
+2026-04-19 16:36:53,425 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:36:57,349 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有17条消息。
+2026-04-19 16:36:57,350 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q1成本与利润】
+净利润：285.35亿元，同比增长1.85%，环比增长0.75%
+营业支出：420.15亿元，同比增长5.80%
+成本收入比：26.50%，同比下降0.85个百分点
+拨备前利润：445.20亿元，同比增长2.90%
+2026-04-19 16:37:01,071 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:37:01,071 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q1'}
+2026-04-19 16:37:01,072 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:37:05,088 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有19条消息。
+2026-04-19 16:37:05,088 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q1经营营收】
+营业收入：780.25亿元，同比增长3.80%，环比增长1.2%
+利息净收入：520.18亿元，同比下降1.50%
+非利息收入：260.07亿元，同比增长18.50%
+手续费及佣金净收入：95.68亿元，同比增长6.25%
+2026-04-19 16:37:06,969 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_asset_quality
+2026-04-19 16:37:06,969 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q1'}
+2026-04-19 16:37:06,970 - agent - INFO - middleware.py:22 - [tool monitor]工具get_asset_quality调用成功
+2026-04-19 16:37:11,920 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有21条消息。
+2026-04-19 16:37:11,921 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q1资产质量与风控】
+不良贷款率：1.28%，同比下降0.06个百分点，环比下降0.02个百分点
+拨备覆盖率：240.2%，同比提高6.0个百分点，环比提高1.3个百分点
+资本充足率：19.10%，同比提高0.10个百分点，环比提高0.1个百分点
+不良贷款余额：365.40亿元，同比下降2.35%
+2026-04-19 16:37:13,870 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_peer_analysis
+2026-04-19 16:37:13,870 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q1'}
+2026-04-19 16:37:13,871 - agent - INFO - middleware.py:22 - [tool monitor]工具get_peer_analysis调用成功
+2026-04-19 16:37:19,253 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有23条消息。
+2026-04-19 16:37:19,253 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q1同业对标与周期分析】
+净息差：1.30%，同比下降13个基点，环比下降2个基点
+资产总额：42,150.35亿元，同比增长8.80%，环比增长2.3%
+存贷比：71.8%，同比提高1.1个百分点，环比提高0.3个百分点
+同业对标：净利润增速在四大行中排名第一，资产规模领先
+周期分析：银行业进入稳健增长期，息差收窄趋势放缓
+2026-04-19 16:37:23,418 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:37:23,418 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q2'}
+2026-04-19 16:37:23,419 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:37:27,346 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有25条消息。
+2026-04-19 16:37:27,346 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q2成本与利润】
+净利润：290.10亿元，同比增长2.10%，环比增长1.67%
+营业支出：423.80亿元，同比增长6.00%
+成本收入比：26.35%，同比下降0.95个百分点
+拨备前利润：450.50亿元，同比增长3.15%
+2026-04-19 16:37:29,478 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:37:29,478 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q2'}
+2026-04-19 16:37:29,479 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:37:33,531 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有27条消息。
+2026-04-19 16:37:33,532 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q2经营营收】
+营业收入：788.50亿元，同比增长4.20%，环比增长1.06%
+利息净收入：522.85亿元，同比下降1.20%
+非利息收入：265.65亿元，同比增长19.75%
+手续费及佣金净收入：98.25亿元，同比增长7.10%
+2026-04-19 16:37:36,297 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_asset_quality
+2026-04-19 16:37:36,297 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q2'}
+2026-04-19 16:37:36,298 - agent - INFO - middleware.py:22 - [tool monitor]工具get_asset_quality调用成功
+2026-04-19 16:37:41,283 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有29条消息。
+2026-04-19 16:37:41,283 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q2资产质量与风控】
+不良贷款率：1.26%，同比下降0.07个百分点，环比下降0.02个百分点
+拨备覆盖率：242.5%，同比提高6.4个百分点，环比提高2.3个百分点
+资本充足率：19.17%，同比提高0.17个百分点，环比提高0.07个百分点
+不良贷款余额：362.15亿元，同比下降3.05%
+2026-04-19 16:37:43,493 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_peer_analysis
+2026-04-19 16:37:43,493 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q2'}
+2026-04-19 16:37:43,494 - agent - INFO - middleware.py:22 - [tool monitor]工具get_peer_analysis调用成功
+2026-04-19 16:37:48,940 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有31条消息。
+2026-04-19 16:37:48,940 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q2同业对标与周期分析】
+净息差：1.29%，同比下降13个基点，环比下降1个基点
+资产总额：42,658.20亿元，同比增长9.05%，环比增长1.2%
+存贷比：72.1%，同比提高1.2个百分点，环比提高0.3个百分点
+同业对标：净利润增速在四大行中排名第一，资本充足率领先
+周期分析：银行业资产质量持续改善，风险抵御能力增强
+2026-04-19 16:38:56,533 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:03,927 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:13,552 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:22,296 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:24,845 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:24,998 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:30,293 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:40,537 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:39:51,443 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:40:00,053 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:40:00,213 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:40:04,467 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:40:04,629 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:40:06,392 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:40:06,533 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:40:09,833 - agent - DEBUG - app.py:13 - [项目启动]向量库已经加载过，跳过
+2026-04-19 16:43:52,243 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:43:52,243 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:43:52
+2026-04-19 16:43:52,243 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 15120
+2026-04-19 16:43:52,243 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:43:52,243 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:43:56,276 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt 内容加载成功
+2026-04-19 16:44:08,696 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt 内容加载成功
+2026-04-19 16:44:08,696 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:44:08,697 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:44:08,697 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:44:08,698 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:44:08,698 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:44:08,698 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:44:08,699 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:44:08,699 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:45:43,071 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 16:45:43,071 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 工商银行2025-Q2的成本与利润情况？
+2026-04-19 16:45:50,874 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:45:50,874 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'ICBC', 'period': '2025-Q2'}
+2026-04-19 16:45:50,875 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:45:54,797 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:45:54,797 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【工商银行2025-Q2成本与利润】
+净利润：290.10亿元，同比增长2.10%，环比增长1.67%
+营业支出：423.80亿元，同比增长6.00%
+成本收入比：26.35%，同比下降0.95个百分点
+拨备前利润：450.50亿元，同比增长3.15%
+2026-04-19 16:48:24,467 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 16:48:24,468 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成24年中国银行的财报分析报告
+2026-04-19 16:48:26,300 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 16:48:26,300 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '生成24年中国银行的财报分析报告'}
+2026-04-19 16:48:26,301 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 16:48:30,896 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 16:48:30,897 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'BOC', 'period': '2025-Q1', 'original_bank': '中国银行', 'original_period': '默认Q1（请指定具体季度）', 'is_full_year': False, 'quarters': ['2025-Q1']}
+2026-04-19 16:48:39,162 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-19 16:48:39,163 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 16:48:39,163 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-19 16:48:39,996 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-19 16:48:39,996 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-19 16:48:43,935 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-19 16:48:43,935 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '中国银行2024年全年财报分析'}
+2026-04-19 16:48:47,147 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-19 16:48:51,161 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-19 16:48:51,161 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 目前公开的参考资料仅包含中国银行2024年年度报告摘要的重要提示部分，未提供具体财务数据或经营成果分析内容。建议查阅刊载于上海证券交易所网站（www.sse.com.cn）及中国银行官网（www.boc.cn）的2024年年度报告全文以获取完整财报分析信息。
+2026-04-19 16:48:56,476 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 16:48:56,476 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2024-Q1'}
+2026-04-19 16:48:56,476 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 16:48:57,187 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-19 16:48:57,188 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到BOC在2024-Q1的经营营收数据
+2026-04-19 16:48:59,746 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_cost_profit
+2026-04-19 16:48:59,746 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2024-Q1'}
+2026-04-19 16:48:59,747 - agent - INFO - middleware.py:22 - [tool monitor]工具get_cost_profit调用成功
+2026-04-19 16:49:00,488 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-19 16:49:00,489 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到BOC在2024-Q1的成本与利润数据
+2026-04-19 16:49:03,194 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_asset_quality
+2026-04-19 16:49:03,194 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2024-Q1'}
+2026-04-19 16:49:03,195 - agent - INFO - middleware.py:22 - [tool monitor]工具get_asset_quality调用成功
+2026-04-19 16:49:03,998 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有17条消息。
+2026-04-19 16:49:03,999 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到BOC在2024-Q1的资产质量与风控数据
+2026-04-19 16:49:06,666 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_peer_analysis
+2026-04-19 16:49:06,667 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2024-Q1'}
+2026-04-19 16:49:06,667 - agent - INFO - middleware.py:22 - [tool monitor]工具get_peer_analysis调用成功
+2026-04-19 16:49:07,534 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有19条消息。
+2026-04-19 16:49:07,534 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到BOC在2024-Q1的同业对标与周期分析数据
+2026-04-19 16:49:11,994 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_bank_data
+2026-04-19 16:49:11,995 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'month': '2024-01'}
+2026-04-19 16:49:11,996 - agent - WARNING - agent_tools.py:345 - [fetch_bank_data]未能检索到银行：BOC在2024-01的运营数据
+2026-04-19 16:49:11,996 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_bank_data调用成功
+2026-04-19 16:49:11,997 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有21条消息。
+2026-04-19 16:49:11,997 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-19 16:56:13,907 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:56:13,907 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:56:13
+2026-04-19 16:56:13,907 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 24528
+2026-04-19 16:56:13,907 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:56:13,908 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:56:14,495 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:14,495 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:14,496 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:14,496 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:14,496 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:14,497 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:19,491 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024半年报摘要.txt 内容加载成功
+2026-04-19 16:56:26,014 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024年报摘要.txt 内容加载成功
+2026-04-19 16:56:26,015 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:26,015 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:26,016 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:56:26,016 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:20,559 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 16:59:20,559 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 16:59:20
+2026-04-19 16:59:20,560 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 13652
+2026-04-19 16:59:20,560 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 16:59:20,560 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 16:59:21,203 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,204 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,204 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,205 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,205 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,206 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,206 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,206 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,207 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,207 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,207 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 16:59:21,207 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:08,660 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 17:03:08,660 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 17:03:08
+2026-04-19 17:03:08,660 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 13280
+2026-04-19 17:03:08,660 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 17:03:08,660 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 17:03:09,260 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,261 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,261 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,262 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,262 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,262 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,263 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,263 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,263 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,264 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,264 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:03:09,265 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:51,630 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 17:06:51,630 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 17:06:51
+2026-04-19 17:06:51,630 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 24676
+2026-04-19 17:06:51,630 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 17:06:51,630 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 17:06:52,280 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,281 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,281 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,282 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,282 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,282 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,282 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,283 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,283 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,283 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,284 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:06:52,284 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,226 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,227 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,227 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,227 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,228 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,228 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,229 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,229 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,230 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:16,230 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:21,132 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2024年报摘要.txt 内容加载成功
+2026-04-19 17:07:21,133 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:07:21,133 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:14,355 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 17:10:14,355 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 17:10:14
+2026-04-19 17:10:14,355 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 17052
+2026-04-19 17:10:14,356 - agent - INFO - logger_handler.py:57 - 📁 日志文件: E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\logs\agent_20260419.log
+2026-04-19 17:10:14,356 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 17:10:15,000 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,001 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,001 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,001 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,002 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,002 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,002 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,002 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,003 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,003 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,003 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,004 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:15,004 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,778 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,778 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,779 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,779 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,780 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,781 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,782 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,782 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,783 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:36,783 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:39,705 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2024半年报摘要.txt 内容加载成功
+2026-04-19 17:10:39,706 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:39,706 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 17:10:39,707 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目 - 副本\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:37,524 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 18:13:37,525 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 18:13:37
+2026-04-19 18:13:37,525 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 18292
+2026-04-19 18:13:37,525 - agent - INFO - logger_handler.py:57 - 📁 日志文件: D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\logs\agent_20260419.log
+2026-04-19 18:13:37,525 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 18:13:38,117 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,117 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,123 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,124 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,124 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,125 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,125 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,125 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,126 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,126 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,126 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,126 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,127 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 18:13:38,127 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:14,530 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 19:05:14,531 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 19:05:14
+2026-04-19 19:05:14,532 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 16332
+2026-04-19 19:05:14,532 - agent - INFO - logger_handler.py:57 - 📁 日志文件: D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\logs\agent_20260419.log
+2026-04-19 19:05:14,532 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 19:05:15,870 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,871 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,886 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,887 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,888 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,888 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,889 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,890 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,890 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,891 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,891 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,892 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,893 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:05:15,893 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:06:05,923 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 19:06:46,061 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 工商银行2025年Q2的资产质量与风控状况？
+2026-04-19 19:07:19,642 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-19 19:07:19,642 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-19 19:07:19
+2026-04-19 19:07:19,643 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 24748
+2026-04-19 19:07:19,643 - agent - INFO - logger_handler.py:57 - 📁 日志文件: D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\logs\agent_20260419.log
+2026-04-19 19:07:19,643 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-19 19:07:20,778 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,780 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,782 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,783 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,783 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,784 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,785 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,785 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,786 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,787 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,788 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,788 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,789 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:20,790 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:07:33,429 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-19 19:07:33,429 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 中国银行2025年Q1的经营营收情况如何？
+2026-04-19 19:07:38,886 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：parse_user_intent
+2026-04-19 19:07:38,888 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '中国银行2025年Q1的经营营收情况如何？'}
+2026-04-19 19:07:38,890 - agent - INFO - middleware.py:22 - [tool monitor]工具parse_user_intent调用成功
+2026-04-19 19:07:43,287 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 19:07:43,287 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {'bank_id': 'BOC', 'period': '2025-Q1', 'original_bank': '中国银行', 'original_period': '25年Q1', 'is_full_year': False, 'quarters': ['2025-Q1']}
+2026-04-19 19:07:50,649 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_revenue
+2026-04-19 19:07:50,650 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'bank_id': 'BOC', 'period': '2025-Q1'}
+2026-04-19 19:07:50,652 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_revenue调用成功
+2026-04-19 19:07:54,714 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 19:07:54,715 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【中国银行2025-Q1经营营收】
+营业收入：658.31亿元，同比增长4.48%，环比增长1.5%
+利息净收入：440.71亿元，同比下降1.83%
+非利息收入：217.60亿元，同比增长20.12%
+手续费及佣金净收入：82.24亿元，同比增长7.37%
+2026-04-19 19:08:30,115 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-19 19:08:30,115 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 金融行业有什么最新动态？
+2026-04-19 19:08:32,574 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_financial_news
+2026-04-19 19:08:32,574 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-19 19:08:32,576 - agent - INFO - middleware.py:22 - [tool monitor]工具get_financial_news调用成功
+2026-04-19 19:08:41,506 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-19 19:08:41,507 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【金融行业最新资讯】
+1. 人民银行发布2025年第三季度货币政策执行报告，强调稳健的货币政策要更加精准有效。
+2. 银保监会发布《关于进一步规范银行业金融机构互联网贷款业务的通知》，加强风险管理。
+3. 财政部发布《关于支持小微企业融资有关税收政策的公告》，进一步减轻小微企业融资成本。
+4. 四大行2025年第三季度财报陆续发布，净利润均实现同比增长。
+5. 数字人民币试点范围扩大至全国100个城市，交易规模突破5000亿元。
+6. 银行业绿色信贷规模突破20万亿元，同比增长30%。
+7. 监管部门发布《银行业保险业数字化转型指导意见》，推动金融机构数字化转型。
+2026-04-19 19:10:24,798 - agent - INFO - vector_store.py:96 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2023年报摘要.txt 内容加载成功
+2026-04-19 19:10:24,799 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,801 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,802 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,803 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,804 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,804 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,805 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,805 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,806 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,806 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,807 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,808 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,808 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-19 19:10:24,809 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\国有金融运营分析与智能决策系统\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过

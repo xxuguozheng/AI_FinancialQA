@@ -1,0 +1,847 @@
+2026-04-18 09:35:47,807 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 09:35:47,807 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-04-18 09:35:50,157 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 09:35:50,157 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 09:35:50,158 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 09:35:50,159 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 09:35:50,159 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1007
+2026-04-18 09:35:51,931 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 09:35:51,931 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 09:35:51,932 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 09:35:51,932 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 09:35:51,932 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-05
+2026-04-18 09:35:53,747 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-18 09:35:53,747 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 09:35:53,748 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-18 09:35:53,748 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 09:35:53,749 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-18 09:35:56,226 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 09:35:56,226 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1007', 'month': '2025-05'}
+2026-04-18 09:35:56,229 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 09:35:56,229 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 09:35:56,230 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {"特征": "55㎡一居 | 独居 | 复合地板", "效率": "覆盖率:94%\\n日均清扫:39㎡\\n无漏扫区域", "耗材": "滤网寿命:剩余60天\\n尘盒清理:每5天", "对比": "清洁效率优于85%小户型用户"}
+2026-04-18 09:35:58,116 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 09:35:58,116 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '小户型复合地板扫地机器人保养建议'}
+2026-04-18 09:36:03,513 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 09:36:03,514 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 09:36:03,514 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 小户型复合地板使用扫地机器人时，应定期清理机器人滚刷和边刷，避免毛发缠绕；及时清空尘盒，防止灰尘堆积影响吸力；每周用干布擦拭机身传感器，确保导航精准；避免在潮湿地面运行，以防地板受潮变形；建议设置虚拟墙或禁区，保护地板边缘和家具脚。
+2026-04-18 09:36:05,038 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 09:36:05,039 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '滤网更换周期和尘盒清理频率建议'}
+2026-04-18 09:36:06,588 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 09:36:06,589 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 09:36:06,589 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 滤网建议每3个月更换一次，尘盒建议每周清理一次。
+2026-04-18 10:01:02,826 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:01:02,827 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 请根据我所在的城市以及天气，给出机器人的保养建议
+2026-04-18 10:01:07,696 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_location
+2026-04-18 10:01:07,696 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:01:07,697 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_location调用成功
+2026-04-18 10:01:07,730 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:01:07,731 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 深圳
+2026-04-18 10:01:13,147 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_weather
+2026-04-18 10:01:13,147 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'city': '深圳'}
+2026-04-18 10:01:13,148 - agent - INFO - middleware.py:22 - [tool monitor]工具get_weather调用成功
+2026-04-18 10:01:13,669 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 10:01:13,675 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 城市深圳天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-04-18 10:01:18,067 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 10:01:18,068 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '扫地机器人保养建议 湿度50% 晴天'}
+2026-04-18 10:01:22,869 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 10:01:23,687 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 10:01:23,687 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 在湿度50%的晴天环境下，建议定期清理扫地机器人的尘盒、滤网和滚刷，避免潮湿导致部件受潮或滋生细菌；同时确保充电座放置在干燥通风处，以延长设备使用寿命。
+2026-04-18 10:06:04,136 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:06:04,137 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 在我城市的天气下，如何保养机器人
+2026-04-18 10:06:09,100 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_location
+2026-04-18 10:06:09,100 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:06:09,100 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_location调用成功
+2026-04-18 10:06:09,253 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:06:09,253 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 深圳
+2026-04-18 10:06:14,755 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_weather
+2026-04-18 10:06:14,755 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'city': '深圳'}
+2026-04-18 10:06:14,756 - agent - INFO - middleware.py:22 - [tool monitor]工具get_weather调用成功
+2026-04-18 10:06:17,239 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 10:06:17,239 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 城市深圳天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-04-18 10:06:23,186 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 10:06:23,186 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '湿度50%晴天环境下扫地机器人保养方法'}
+2026-04-18 10:06:27,285 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 10:06:32,712 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 10:06:32,712 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 在湿度50%的晴天环境下，扫地机器人保养应重点注意：及时清理尘盒和滤网，避免灰尘受潮结块；检查边刷和主刷是否有缠绕物并清理；确保充电触点干燥清洁；定期擦拭机身外壳，防止静电吸附灰尘；避免长时间暴晒，以防电池老化。
+2026-04-18 10:07:11,776 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:07:11,777 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 帮我生成我的使用报告
+2026-04-18 10:07:16,704 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 10:07:16,704 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:07:16,705 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 10:07:16,860 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:07:16,860 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1001
+2026-04-18 10:07:20,724 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 10:07:20,724 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:07:20,725 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 10:07:20,971 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 10:07:20,971 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-01
+2026-04-18 10:07:24,640 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-18 10:07:24,640 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:07:24,640 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-18 10:07:25,469 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 10:07:25,469 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-18 10:07:28,759 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 10:07:28,760 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1001', 'month': '2025-01'}
+2026-04-18 10:07:28,761 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 10:07:32,937 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 10:07:32,937 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | {"特征": "65㎡公寓 | 单身 | 木地板", "效率": "覆盖率:85%\\n日均清扫:45㎡\\n漏扫区域:沙发底部（高度不足）", "耗材": "主刷寿命:剩余60天\\nHEPA滤网:剩余40%", "对比": "优于65%同面积用户（清洁频率更高）"}
+2026-04-18 10:07:35,695 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 10:07:35,695 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '扫地机器人主刷和HEPA滤网保养建议'}
+2026-04-18 10:07:39,876 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 10:07:43,900 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 10:07:43,900 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 主刷保养建议：定期清理缠绕在主刷上的毛发和杂物，建议每1-2周检查并清洁一次；若为主刷为胶刷或胶毛一体设计，可用湿布擦拭后晾干。HEPA滤网保养建议：不可水洗，应每2-3个月更换一次，若使用环境灰尘较多可适当缩短更换周期；取出滤网时避免剧烈拍打，以防二次污染。
+2026-04-18 10:07:45,994 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 10:07:45,994 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '扫地机器人漏扫区域处理建议'}
+2026-04-18 10:07:48,992 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 10:07:51,386 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 10:07:51,386 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 针对扫地机器人漏扫区域，建议手动清理遗漏区域，或通过APP设置虚拟墙/禁区调整清扫路径，确保覆盖全面；部分机型支持断点续扫功能，可避免重复清扫已覆盖区域。
+2026-04-18 10:36:04,076 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目\data\2025年Q1运营报告.txt 内容加载成功
+2026-04-18 10:36:04,748 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目\data\2025年Q2行业资讯.txt 内容加载成功
+2026-04-18 10:36:05,548 - agent - INFO - vector_store.py:96 - [加载知识库]E:\Cache\Code\Trae_CN\AI大模型RAG与智能体开发_Agent项目\data\企业内部数据.txt 内容加载成功
+2026-04-18 10:37:14,131 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:37:14,131 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 总结2025年Q1运营情况
+2026-04-18 10:37:17,775 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:37:17,776 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'overall_performance', 'period': '2025-Q1'}
+2026-04-18 10:37:17,776 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:37:17,777 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:37:17,777 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到overall_performance在2025-Q1的运营数据
+2026-04-18 10:37:21,237 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:37:21,237 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'revenue', 'period': '2025-Q1'}
+2026-04-18 10:37:21,238 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:37:21,239 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 10:37:21,240 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到revenue在2025-Q1的运营数据
+2026-04-18 10:37:24,026 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:37:24,027 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'cost', 'period': '2025-Q1'}
+2026-04-18 10:37:24,027 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:37:24,028 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 10:37:24,028 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到cost在2025-Q1的运营数据
+2026-04-18 10:37:27,059 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:37:27,060 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'profit', 'period': '2025-Q1'}
+2026-04-18 10:37:27,060 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:37:27,061 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 10:37:27,061 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到profit在2025-Q1的运营数据
+2026-04-18 10:37:32,829 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 10:37:32,830 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技', 'period': '2025-Q1'}
+2026-04-18 10:37:32,830 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 10:37:32,831 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 10:37:32,831 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业趋势】
+市场规模：5,000亿元，同比增长18.5%
+增长率：较上季度提升2.3个百分点
+竞争格局：前五大企业市场份额达到65%
+热点领域：人工智能、云计算、5G
+未来预测：预计全年增长20%以上
+2026-04-18 10:37:44,928 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:37:44,928 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 获取科技行业的最新资讯
+2026-04-18 10:37:49,387 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-18 10:37:49,387 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技'}
+2026-04-18 10:37:49,388 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-18 10:37:49,388 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:37:49,389 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业资讯】
+1. 人工智能技术在企业中的应用率达到65%，同比增长25%。
+2. 云计算市场规模突破3000亿元，年增长率达到35%。
+3. 5G技术在工业互联网中的应用案例超过1000个。
+4. 半导体行业投资增长20%，主要集中在先进制程领域。
+2026-04-18 10:37:57,901 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:37:57,901 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 查询2025-Q1的销售业绩
+2026-04-18 10:37:59,993 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:37:59,993 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '销售业绩', 'period': '2025-Q1'}
+2026-04-18 10:37:59,994 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:37:59,995 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:37:59,995 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 销售业绩：1.2亿元，同比增长15.3%，环比增长8.7%
+2026-04-18 10:38:04,086 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:38:04,087 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析科技行业2025-Q1的市场趋势
+2026-04-18 10:38:07,955 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 10:38:07,955 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技', 'period': '2025-Q1'}
+2026-04-18 10:38:07,955 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 10:38:07,956 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:38:07,956 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业趋势】
+市场规模：5,000亿元，同比增长18.5%
+增长率：较上季度提升2.3个百分点
+竞争格局：前五大企业市场份额达到65%
+热点领域：人工智能、云计算、5G
+未来预测：预计全年增长20%以上
+2026-04-18 10:38:15,116 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:38:15,116 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成我的运营报告
+2026-04-18 10:38:17,548 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-18 10:38:17,548 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:38:17,549 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-18 10:38:17,549 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:38:17,549 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-18 10:38:19,700 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 10:38:19,700 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:38:19,701 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 10:38:19,702 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 10:38:19,702 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1010
+2026-04-18 10:38:20,998 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 10:38:20,999 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:38:20,999 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 10:38:21,000 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 10:38:21,000 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-07
+2026-04-18 10:38:23,037 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 10:38:23,037 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1010', 'month': '2025-07'}
+2026-04-18 10:38:23,038 - agent - WARNING - agent_tools.py:166 - [fetch_external_data]未能检索到用户：1010在2025-07的运营数据
+2026-04-18 10:38:23,038 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 10:38:23,039 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 10:38:23,039 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-18 10:38:26,251 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 10:38:26,252 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营分析报告关键指标和决策建议框架'}
+2026-04-18 10:38:32,473 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 10:38:32,474 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 10:38:32,474 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营分析报告关键指标包括：2025年Q1营业收入1.2亿元（同比增长15.3%，环比增长8.7%），净利润2,100万元（同比增长22.5%，环比增长12.8%）；市场份额提升2.3个百分点，行业整体增长12.5%；华东地区收入占比42.5%（同比增长22.3%），西南地区增长最快（同比增长31.8%）；供应链方面，供应商120家（核心20家），平均采购周期15天，库存周转率8次/年；客户服务满意度95%，平均响应时间2小时，问题解决率98%。决策建议应聚焦巩固华东优势、加快西南市场拓展、优化核心供应商合作及维持高客户服务质量。
+2026-04-18 10:51:56,315 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 10:51:56,315 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 本年度的运营成本分析
+2026-04-18 10:52:00,159 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 10:52:00,160 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 10:52:00,160 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 10:52:00,408 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 10:52:00,408 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-05
+2026-04-18 10:52:05,242 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:52:05,242 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '运营成本', 'period': '2025'}
+2026-04-18 10:52:05,243 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:52:05,828 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 10:52:05,828 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到运营成本在2025的运营数据
+2026-04-18 10:52:10,473 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:52:10,473 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '运营成本', 'period': '2025-Q1'}
+2026-04-18 10:52:10,474 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:52:11,458 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 10:52:11,458 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 运营成本：8,900万元，同比增长10.2%，环比增长5.8%
+2026-04-18 10:52:16,682 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 10:52:16,682 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营成本分析方法与优化策略'}
+2026-04-18 10:52:20,085 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 10:52:23,930 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 10:52:23,930 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 根据2025年Q1运营报告，企业本季度运营成本为8,900万元，同比增长10.2%，低于收入增长率（15.3%），显示成本控制良好。其中，人力成本增长8.7%，原材料成本增长12.3%，物流成本增长5.6%。报告未提及具体的成本分析方法与优化策略。
+2026-04-18 10:52:27,937 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 10:52:27,937 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '运营成本', 'period': '2025-Q2'}
+2026-04-18 10:52:27,937 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 10:52:28,923 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 10:52:28,923 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 运营成本：9,500万元，同比增长12.0%，环比增长6.7%
+2026-04-18 13:55:03,585 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 13:55:03,585 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 总结2025年Q1运营情况
+2026-04-18 13:55:06,236 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 13:55:06,236 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025年Q1运营情况'}
+2026-04-18 13:55:09,737 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 13:55:09,738 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 13:55:09,738 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年第一季度，公司整体运营状况良好，营业收入达1.2亿元，同比增长15.3%，环比增长8.7%；净利润为2,100万元，同比增长22.5%，环比增长12.8%。运营成本为8,900万元，同比增长10.2%，低于收入增速，成本控制有效。
+2026-04-18 13:55:12,828 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 13:55:12,828 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '用户增长率', 'period': '2025-Q1'}
+2026-04-18 13:55:12,829 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 13:55:12,830 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 13:55:12,830 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到用户增长率在2025-Q1的运营数据
+2026-04-18 13:55:15,741 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 13:55:15,741 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '产品销量', 'period': '2025-Q1'}
+2026-04-18 13:55:15,742 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 13:55:15,742 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 13:55:15,742 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到产品销量在2025-Q1的运营数据
+2026-04-18 13:55:19,816 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 13:55:19,816 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '市场份额', 'period': '2025-Q1'}
+2026-04-18 13:55:19,817 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 13:55:19,818 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 13:55:19,818 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 市场份额：28.5%，同比增长2.3个百分点，环比增长0.8个百分点
+2026-04-18 13:55:23,434 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 13:55:23,434 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技', 'period': '2025-Q1'}
+2026-04-18 13:55:23,435 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 13:55:23,435 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 13:55:23,436 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业趋势】
+市场规模：5,000亿元，同比增长18.5%
+增长率：较上季度提升2.3个百分点
+竞争格局：前五大企业市场份额达到65%
+热点领域：人工智能、云计算、5G
+未来预测：预计全年增长20%以上
+2026-04-18 13:55:35,881 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 13:55:35,881 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 获取科技行业的最新资讯
+2026-04-18 13:55:38,268 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-18 13:55:38,268 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技'}
+2026-04-18 13:55:38,269 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-18 13:55:38,269 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 13:55:38,270 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业资讯】
+1. 人工智能技术在企业中的应用率达到65%，同比增长25%。
+2. 云计算市场规模突破3000亿元，年增长率达到35%。
+3. 5G技术在工业互联网中的应用案例超过1000个。
+4. 半导体行业投资增长20%，主要集中在先进制程领域。
+2026-04-18 13:55:50,417 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 13:55:50,417 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 查询2025-Q1的销售业绩
+2026-04-18 13:55:53,901 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 13:55:53,902 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025-Q1 销售业绩'}
+2026-04-18 13:55:56,370 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 13:55:56,371 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 13:55:56,371 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年第一季度，公司营业收入达1.2亿元，同比增长15.3%，环比增长8.7%；净利润为2,100万元，同比增长22.5%，环比增长12.8%。
+2026-04-18 13:55:59,729 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 13:55:59,730 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '销售业绩', 'period': '2025-Q1'}
+2026-04-18 13:55:59,730 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 13:55:59,731 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 13:55:59,731 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 销售业绩：1.2亿元，同比增长15.3%，环比增长8.7%
+2026-04-18 13:56:10,888 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 13:56:10,888 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析科技行业2025-Q1的市场趋势
+2026-04-18 13:56:15,739 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 13:56:15,739 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '科技行业 2025-Q1 市场趋势'}
+2026-04-18 13:56:18,027 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 13:56:18,028 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 13:56:18,028 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 参考资料仅包含2025年Q2的行业资讯，未提供2025年Q1的市场趋势信息。
+2026-04-18 13:56:23,601 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 13:56:23,602 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技', 'period': '2025-Q1'}
+2026-04-18 13:56:23,602 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 13:56:23,603 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 13:56:23,603 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业趋势】
+市场规模：5,000亿元，同比增长18.5%
+增长率：较上季度提升2.3个百分点
+竞争格局：前五大企业市场份额达到65%
+热点领域：人工智能、云计算、5G
+未来预测：预计全年增长20%以上
+2026-04-18 13:56:33,746 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 13:56:33,746 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成我的运营报告
+2026-04-18 13:56:35,840 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-18 13:56:35,841 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 13:56:35,841 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-18 13:56:35,842 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 13:56:35,842 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-18 13:56:37,869 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 13:56:37,869 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 13:56:37,870 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 13:56:37,870 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 13:56:37,870 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1008
+2026-04-18 13:56:39,400 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 13:56:39,401 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 13:56:39,402 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 13:56:39,402 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 13:56:39,402 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-01
+2026-04-18 13:56:42,207 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 13:56:42,208 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1008', 'month': '2025-01'}
+2026-04-18 13:56:42,209 - agent - WARNING - agent_tools.py:166 - [fetch_external_data]未能检索到用户：1008在2025-01的运营数据
+2026-04-18 13:56:42,209 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 13:56:42,210 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 13:56:42,210 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-18 13:56:44,451 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 13:56:44,451 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营分析报告模板和关键指标'}
+2026-04-18 13:56:50,548 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 13:56:50,550 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 13:56:50,550 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营分析报告可包含以下关键指标：营业收入（如2025年Q1达1.2亿元，同比增长15.3%）、净利润（2,100万元，同比增长22.5%）；生产效率方面，产能利用率85%、良品率98.5%、平均生产周期7天；供应链管理包括供应商数量120家（核心20家）、平均采购周期15天、库存周转率8次/年；客户服务指标有客户满意度95%、平均响应时间2小时、问题解决率98%；区域销售分布为华东40%、华北25%、华南15%、西南及其他各10%。
+2026-04-18 13:56:52,735 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 13:56:52,735 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025年企业运营决策建议和市场趋势'}
+2026-04-18 13:56:57,498 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 13:56:57,499 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 13:56:57,499 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年企业运营决策建议和市场趋势包括：行业预计未来三年复合增长率超20%，技术创新（如人工智能、大数据、物联网）成为核心竞争力；绿色低碳与可持续发展是重要方向；国际化是应对国内竞争加剧的必然选择；企业应加大核心产品推广、加速新业务用户增长、优化供应链以降低成本、加强研发投入推出新产品；同时，数字化转型加速，云服务、大数据分析、物联网应用率提升，低代码/无代码平台和数字孪生技术助力效率提升。
+2026-04-18 14:01:21,805 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 14:01:21,806 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 总结2025年Q1运营情况
+2026-04-18 14:01:24,129 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 14:01:24,129 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025年Q1运营情况'}
+2026-04-18 14:01:28,241 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 14:01:28,242 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 14:01:28,242 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年第一季度，公司整体运营状况良好，营业收入达1.2亿元，同比增长15.3%，环比增长8.7%；净利润为2,100万元，同比增长22.5%，环比增长12.8%。运营成本为8,900万元，同比增长10.2%，低于收入增速，成本控制有效。
+2026-04-18 14:01:33,908 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 14:01:33,908 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '销售业绩', 'period': '2025-Q1'}
+2026-04-18 14:01:33,909 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 14:01:33,909 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 14:01:33,909 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 销售业绩：1.2亿元，同比增长15.3%，环比增长8.7%
+2026-04-18 14:01:36,505 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 14:01:36,505 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '客户增长率', 'period': '2025-Q1'}
+2026-04-18 14:01:36,506 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 14:01:36,507 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 14:01:36,507 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到客户增长率在2025-Q1的运营数据
+2026-04-18 14:01:39,249 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 14:01:39,249 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '运营效率', 'period': '2025-Q1'}
+2026-04-18 14:01:39,250 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 14:01:39,251 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 14:01:39,251 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到运营效率在2025-Q1的运营数据
+2026-04-18 14:01:42,140 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 14:01:42,140 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '净利润', 'period': '2025-Q1'}
+2026-04-18 14:01:42,141 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 14:01:42,141 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 14:01:42,141 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到净利润在2025-Q1的运营数据
+2026-04-18 14:01:53,503 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 14:01:53,504 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 获取科技行业的最新资讯
+2026-04-18 14:01:55,602 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-18 14:01:55,603 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技'}
+2026-04-18 14:01:55,603 - agent - INFO - agent_tools.py:198 - [get_industry_news]使用模拟数据，industry=科技
+2026-04-18 14:01:55,604 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-18 14:01:55,604 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 14:01:55,605 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业资讯】
+1. 人工智能技术在企业中的应用率达到65%，同比增长25%。
+2. 云计算市场规模突破3000亿元，年增长率达到35%。
+3. 5G技术在工业互联网中的应用案例超过1000个。
+4. 半导体行业投资增长20%，主要集中在先进制程领域。
+2026-04-18 14:02:06,089 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 14:02:06,090 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 查询2025-Q1的销售业绩
+2026-04-18 14:02:09,941 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 14:02:09,941 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025-Q1 销售业绩'}
+2026-04-18 14:02:13,346 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 14:02:13,347 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 14:02:13,347 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年第一季度，公司营业收入达1.2亿元，同比增长15.3%，环比增长8.7%；净利润为2,100万元，同比增长22.5%，环比增长12.8%。
+2026-04-18 14:02:16,817 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 14:02:16,818 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '销售业绩', 'period': '2025-Q1'}
+2026-04-18 14:02:16,818 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 14:02:16,819 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 14:02:16,819 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 销售业绩：1.2亿元，同比增长15.3%，环比增长8.7%
+2026-04-18 14:02:28,459 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 14:02:28,459 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析科技行业2025-Q1的市场趋势
+2026-04-18 14:02:32,371 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 14:02:32,371 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '科技行业 2025-Q1 市场趋势'}
+2026-04-18 14:02:34,425 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 14:02:34,426 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 14:02:34,426 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 参考资料中未包含2025年第一季度（Q1）的科技行业市场趋势信息，所提供内容均为2025年第二季度（Q2）的行业资讯。
+2026-04-18 14:02:39,324 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 14:02:39,324 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技', 'period': '2025-Q1'}
+2026-04-18 14:02:39,325 - agent - INFO - agent_tools.py:249 - [get_market_trend]使用模拟数据，industry=科技, period=2025-Q1
+2026-04-18 14:02:39,325 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 14:02:39,326 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 14:02:39,326 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业趋势】
+市场规模：5,000亿元，同比增长18.5%
+增长率：较上季度提升2.3个百分点
+竞争格局：前五大企业市场份额达到65%
+热点领域：人工智能、云计算、5G
+未来预测：预计全年增长20%以上
+2026-04-18 14:02:49,534 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 14:02:49,534 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 生成我的运营报告
+2026-04-18 14:02:51,752 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-18 14:02:51,752 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 14:02:51,752 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-18 14:02:51,753 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 14:02:51,753 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-18 14:02:53,978 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 14:02:53,978 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 14:02:53,979 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 14:02:53,979 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 14:02:53,980 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1001
+2026-04-18 14:02:55,017 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 14:02:55,017 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 14:02:55,018 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 14:02:55,018 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 14:02:55,018 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-11
+2026-04-18 14:02:57,680 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 14:02:57,681 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1001', 'month': '2025-11'}
+2026-04-18 14:02:57,682 - agent - WARNING - agent_tools.py:341 - [fetch_external_data]未能检索到用户：1001在2025-11的运营数据
+2026-04-18 14:02:57,682 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 14:02:57,683 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 14:02:57,683 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-18 14:03:00,830 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 14:03:00,830 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': 'sales_revenue', 'period': '2025-11'}
+2026-04-18 14:03:00,831 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 14:03:00,831 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 14:03:00,831 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到sales_revenue在2025-11的运营数据
+2026-04-18 14:03:03,673 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 14:03:03,673 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营分析报告模板与关键指标'}
+2026-04-18 14:03:09,125 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 14:03:09,126 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 14:03:09,126 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营分析报告可包含以下关键指标：营业收入（如2025年Q1达1.2亿元，同比增长15.3%）、净利润（2,100万元，同比增长22.5%）；区域销售分布（华东40%、华北25%、华南15%、西南及其他各10%）；生产效率（产能利用率85%、良品率98.5%、平均生产周期7天）；供应链管理（供应商120家、核心20家、平均采购周期15天、库存周转率8次/年）；客户服务（满意度95%、平均响应时间2小时、问题解决率98%）。
+2026-04-18 14:03:11,656 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 14:03:11,656 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025年企业运营最佳实践与决策建议'}
+2026-04-18 14:03:15,731 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 14:03:15,732 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-18 14:03:15,732 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年企业运营应聚焦以下最佳实践与决策建议：加大核心产品市场推广，目标市场份额达30%；加速新业务用户增长，目标环比增长40%；优化供应链管理，降低原材料成本5%；加强研发投入，推出2-3款新产品。同时，应把握行业高速增长机遇（预计未来三年复合增长率超20%），强化人工智能、大数据和物联网等技术创新应用，推进绿色低碳与可持续发展，并积极拓展国际化布局以应对国内市场竞争加剧。
+2026-04-18 14:40:12,753 - agent - INFO - agent_tools.py:112 - [get_market_trend]正在调用智兔数服API: https://api.zhituapi.com/hs/realtime/latest
+2026-04-18 14:40:13,112 - agent - WARNING - agent_tools.py:151 - [get_market_trend]API调用失败，状态码：404
+2026-04-18 14:58:57,480 - agent - INFO - agent_tools.py:86 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/000001.SZ
+2026-04-18 14:58:57,729 - agent - INFO - agent_tools.py:91 - [fetch_financial_ratios]成功获取股票000001的财务指标
+2026-04-18 15:00:03,349 - agent - INFO - agent_tools.py:86 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600036.SZ
+2026-04-18 15:00:03,825 - agent - INFO - agent_tools.py:91 - [fetch_financial_ratios]成功获取股票600036的财务指标
+2026-04-18 15:00:03,826 - agent - INFO - agent_tools.py:86 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/601318.SZ
+2026-04-18 15:00:04,051 - agent - INFO - agent_tools.py:91 - [fetch_financial_ratios]成功获取股票601318的财务指标
+2026-04-18 15:00:04,052 - agent - INFO - agent_tools.py:86 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600000.SZ
+2026-04-18 15:00:04,282 - agent - INFO - agent_tools.py:91 - [fetch_financial_ratios]成功获取股票600000的财务指标
+2026-04-18 20:52:54,014 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 20:52:54,015 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 公司目前的运营状况如何？
+2026-04-18 20:52:59,017 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 20:52:59,017 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '公司运营状况分析'}
+2026-04-18 20:53:04,398 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 20:53:11,102 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 20:53:11,103 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年第一季度，公司整体运营状况良好，营业收入达1.2亿元，同比增长15.3%，环比增长8.7%；净利润为2,100万元，同比增长22.5%，环比增长12.8%。各区域中，华东地区收入占比最高（42.5%），西南地区增长最快（同比增31.8%）。运营成本为8,900万元，同比增长10.2%，低于收入增速，成本控制良好。公司市场份额提升2.3个百分点，行业整体增长12.5%。第二季度目标为营收1.35亿元、净利润2,400万元。
+2026-04-18 20:53:16,828 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 20:53:16,829 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '营业收入', 'period': '2025-Q1'}
+2026-04-18 20:53:16,829 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 20:53:17,506 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 20:53:17,507 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到营业收入在2025-Q1的运营数据
+2026-04-18 20:53:22,084 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 20:53:22,085 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '净利润', 'period': '2025-Q1'}
+2026-04-18 20:53:22,085 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 20:53:22,732 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 20:53:22,734 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到净利润在2025-Q1的运营数据
+2026-04-18 20:53:29,551 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 20:53:29,552 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '企业服务', 'period': '2025-Q1'}
+2026-04-18 20:53:29,552 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/000001.SZ
+2026-04-18 20:53:29,901 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票000001的财务指标
+2026-04-18 20:53:29,902 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600519.SZ
+2026-04-18 20:53:30,139 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票600519的财务指标
+2026-04-18 20:53:30,140 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600036.SZ
+2026-04-18 20:53:30,377 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票600036的财务指标
+2026-04-18 20:53:30,378 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 20:53:48,866 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 20:53:48,867 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【企业服务行业市场趋势 - 2025-Q1】
+数据来源：智兔数服API
+--------------------------------------------------
+
+【平安银行财务指标 - 2025-Q1】
+----------------------------------------
+净资产收益率：2.8165%
+扣非每股收益：0.62元
+主营收入同比增长：-13.0539%
+净利润同比增长：-5.5987%
+毛利率：-%
+净利率：41.8167%
+资产负债比率：91.2405%
+加权净资产收益率：2.8%
+----------------------------------------
+截止日期：20250331
+披露日期：20250419
+
+【贵州茅台财务指标 - 2025-Q1】
+----------------------------------------
+净资产收益率：10.9255%
+扣非每股收益：-元
+主营收入同比增长：10.6674%
+净利润同比增长：11.6239%
+毛利率：91.9736%
+净利率：54.8895%
+资产负债比率：14.143%
+加权净资产收益率：10.92%
+----------------------------------------
+截止日期：20250331
+披露日期：20250430
+
+【招商银行】
+未能获取到财务数据
+2026-04-18 20:53:54,229 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-18 20:53:54,229 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '企业服务'}
+2026-04-18 20:53:54,230 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-18 20:53:54,723 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 20:53:54,724 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到企业服务行业的最新资讯
+2026-04-18 20:57:38,471 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 20:57:38,472 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 2025年Q1的用户增长情况？
+2026-04-18 20:57:42,639 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 20:57:42,640 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025年Q1用户增长情况'}
+2026-04-18 20:57:44,423 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 20:57:45,286 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 20:57:45,286 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 参考资料中未提及2025年Q1用户增长情况的具体数据。
+2026-04-18 20:57:51,391 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 20:57:51,392 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '用户增长', 'period': '2025-Q1'}
+2026-04-18 20:57:51,392 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 20:57:52,071 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 20:57:52,072 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到用户增长在2025-Q1的运营数据
+2026-04-18 20:58:27,402 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 20:58:27,403 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 2025年Q1的运营增长情况？
+2026-04-18 20:58:31,773 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 20:58:31,774 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025年Q1运营增长情况'}
+2026-04-18 20:58:35,302 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 20:58:38,668 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 20:58:38,669 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年Q1公司营业收入达1.2亿元，同比增长15.3%，环比增长8.7%；净利润为2,100万元，同比增长22.5%，环比增长12.8%。运营成本为8,900万元，同比增长10.2%，低于收入增速，成本控制良好。
+2026-04-18 21:01:13,168 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:01:13,168 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 科技行业有什么最新动态？
+2026-04-18 21:01:19,203 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-18 21:01:19,203 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '科技'}
+2026-04-18 21:01:19,204 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-18 21:01:23,340 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:01:23,341 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【科技行业资讯】
+1. 生成式AI技术在创业公司中的应用率达到85%，同比增长35%。
+2. 云服务成本同比下降20%，使初创公司技术投入减少30%。
+3. 低代码平台使用率增长45%，加速产品开发周期。
+4. 数据安全成为初创公司首要技术挑战，相关投入增长50%。
+2026-04-18 21:07:41,339 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:07:41,339 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 公司目前的运营状况如何？
+2026-04-18 21:07:46,330 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:07:46,330 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营状况评估指标和方法'}
+2026-04-18 21:07:51,685 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:07:57,793 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:07:57,794 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营状况评估指标包括：营业收入（2025年Q1为1.2亿元，同比增长15.3%）、净利润（2,100万元，同比增长22.5%）、产能利用率（85%）、良品率（98.5%）、库存周转率（8次/年）、客户满意度（95%）、问题解决率（98%）、平均响应时间（2小时）及区域销售分布（华东占40%、华北25%等）。评估方法基于财务数据、生产效率、供应链管理与客户服务等多维度量化指标进行综合分析。
+2026-04-18 21:08:04,897 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:08:04,897 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '营业收入', 'period': '2025-Q1'}
+2026-04-18 21:08:04,898 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:08:05,578 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 21:08:05,578 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到营业收入在2025-Q1的运营数据
+2026-04-18 21:08:08,998 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:08:08,999 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '净利润', 'period': '2025-Q1'}
+2026-04-18 21:08:08,999 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:08:09,648 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 21:08:09,648 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到净利润在2025-Q1的运营数据
+2026-04-18 21:08:16,355 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 21:08:16,356 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:08:16,356 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 21:08:16,512 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 21:08:16,512 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1008
+2026-04-18 21:08:20,274 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 21:08:20,274 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:08:20,275 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 21:08:20,523 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 21:08:20,523 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-09
+2026-04-18 21:08:25,127 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-18 21:08:25,127 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:08:25,128 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-18 21:08:25,962 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 21:08:25,962 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-18 21:08:32,684 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 21:08:32,684 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1008', 'month': '2025-09'}
+2026-04-18 21:08:32,685 - agent - WARNING - agent_tools.py:362 - [fetch_external_data]未能检索到用户：1008在2025-09的运营数据
+2026-04-18 21:08:32,685 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 21:08:32,686 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-18 21:08:32,686 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-18 21:08:38,114 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:08:38,115 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营状况分析报告模板和关键指标'}
+2026-04-18 21:08:43,135 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:08:49,342 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有17条消息。
+2026-04-18 21:08:49,343 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营状况分析报告模板通常包括总体运营情况、各业务板块表现、区域分布及运营数据等部分。关键指标涵盖：营业收入（如1.2亿元，同比增长15.3%）、净利润（如2,100万元，同比增长22.5%）、产能利用率（85%）、良品率（98.5%）、平均生产周期（7天）、库存周转率（8次/年）、客户满意度（95%）、问题解决率（98%）、平均响应时间（2小时）以及区域销售占比（如华东40%、华北25%等）。
+2026-04-18 21:08:56,227 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 21:08:56,227 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '制造业', 'period': '2025-Q3'}
+2026-04-18 21:08:56,228 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/000001.SZ
+2026-04-18 21:08:56,441 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票000001的财务指标
+2026-04-18 21:08:56,443 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600519.SZ
+2026-04-18 21:08:56,690 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票600519的财务指标
+2026-04-18 21:08:56,692 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600036.SZ
+2026-04-18 21:08:56,906 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票600036的财务指标
+2026-04-18 21:08:56,908 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 21:09:15,355 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有19条消息。
+2026-04-18 21:09:15,356 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【制造业行业市场趋势 - 2025-Q3】
+数据来源：智兔数服API
+--------------------------------------------------
+
+【平安银行财务指标 - 2025-Q3】
+----------------------------------------
+净资产收益率：7.5711%
+扣非每股收益：1.87元
+主营收入同比增长：-9.7811%
+净利润同比增长：-3.4987%
+毛利率：-%
+净利率：38.0846%
+资产负债比率：91.0187%
+加权净资产收益率：8.28%
+----------------------------------------
+截止日期：20250930
+披露日期：20251025
+
+【贵州茅台财务指标 - 2025-Q3】
+----------------------------------------
+净资产收益率：26.3688%
+扣非每股收益：-元
+主营收入同比增长：6.32%
+净利润同比增长：6.1356%
+毛利率：91.2934%
+净利率：52.0801%
+资产负债比率：12.8088%
+加权净资产收益率：24.64%
+----------------------------------------
+截止日期：20250930
+披露日期：20251030
+
+【招商银行】
+未能获取到财务数据
+2026-04-18 21:09:19,739 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-18 21:09:19,739 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '制造业'}
+2026-04-18 21:09:19,740 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-18 21:09:20,203 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有21条消息。
+2026-04-18 21:09:20,204 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到制造业行业的最新资讯
+2026-04-18 21:16:26,599 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:16:26,599 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析企业运营数据
+2026-04-18 21:16:30,282 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 21:16:30,282 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:16:30,283 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 21:16:30,407 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:16:30,407 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1001
+2026-04-18 21:16:34,062 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 21:16:34,062 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:16:34,063 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 21:16:34,280 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 21:16:34,280 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-12
+2026-04-18 21:16:40,146 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-04-18 21:16:40,146 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:16:40,147 - agent - INFO - middleware.py:22 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-18 21:16:40,949 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 21:16:40,950 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-18 21:16:44,154 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 21:16:44,155 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1001', 'month': '2025-12'}
+2026-04-18 21:16:44,156 - agent - WARNING - agent_tools.py:362 - [fetch_external_data]未能检索到用户：1001在2025-12的运营数据
+2026-04-18 21:16:44,156 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 21:16:44,157 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 21:16:44,157 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-18 21:16:50,285 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:16:50,285 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营数据分析方法与决策建议'}
+2026-04-18 21:16:55,513 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:17:01,624 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 21:17:01,624 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业2025年Q1运营数据显示营业收入1.2亿元（同比+15.3%，环比+8.7%），净利润2100万元（同比+22.5%，环比+12.8%）。区域销售以华东为主（40%），华北次之（25%）。生产方面，产能利用率85%，良品率98.5%，平均生产周期7天。供应链有120家供应商（核心20家），平均采购周期15天，库存周转率8次/年。客户服务满意度95%，平均响应时间2小时，问题解决率98%。
+2026-04-18 21:17:48,410 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:17:48,410 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析当前企业运营数据和趋势
+2026-04-18 21:17:52,879 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:17:52,879 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营数据分析和趋势'}
+2026-04-18 21:17:57,860 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:18:04,193 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:18:04,193 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营数据显示：产能利用率达85%，良品率为98.5%，平均生产周期7天；库存周转率8次/年，平均采购周期15天，核心供应商20家；客户满意度95%，问题解决率98%，平均响应时间2小时；华东地区销售额占比最高（40%），其次为华北（25%）和华南（15%）。趋势方面，企业数字化转型加速，云服务、大数据分析、物联网技术应用率同比提升25%，低代码/无代码平台及数字孪生技术逐步普及，助力流程优化与效率提升。
+2026-04-18 21:18:08,549 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 21:18:08,550 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:18:08,550 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 21:18:08,675 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 21:18:08,676 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1006
+2026-04-18 21:18:09,800 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 21:18:09,801 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:18:09,801 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 21:18:10,017 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 21:18:10,017 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-02
+2026-04-18 21:18:13,885 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 21:18:13,885 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1006', 'month': '2025-02'}
+2026-04-18 21:18:13,886 - agent - WARNING - agent_tools.py:362 - [fetch_external_data]未能检索到用户：1006在2025-02的运营数据
+2026-04-18 21:18:13,886 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 21:18:13,887 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 21:18:13,887 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-18 21:18:18,626 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:18:18,627 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '销售额', 'period': '2025-Q1'}
+2026-04-18 21:18:18,627 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:18:19,244 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 21:18:19,244 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到销售额在2025-Q1的运营数据
+2026-04-18 21:18:22,653 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:18:22,653 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '利润率', 'period': '2025-Q1'}
+2026-04-18 21:18:22,654 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:18:23,273 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 21:18:23,273 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到利润率在2025-Q1的运营数据
+2026-04-18 21:23:50,948 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:23:50,949 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析企业运营数据和趋势
+2026-04-18 21:23:54,977 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:23:54,977 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营数据分析方法和关键指标'}
+2026-04-18 21:24:00,516 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:24:07,396 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:24:07,397 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营数据分析涵盖多个维度的关键指标：财务方面，2025年Q1营业收入1.2亿元（同比增15.3%），净利润2100万元（同比增22.5%）；生产效率方面，产能利用率85%，良品率98.5%，平均生产周期7天；供应链方面，供应商共120家（核心20家），平均采购周期15天，库存周转率8次/年；客户服务方面，客户满意度95%，平均响应时间2小时，问题解决率98%；区域销售分布上，华东占40%、华北25%、华南15%、西南及其他地区各10%。
+2026-04-18 21:24:12,568 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:24:12,568 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '营业收入', 'period': '2025-Q1'}
+2026-04-18 21:24:12,569 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:24:13,249 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 21:24:13,250 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到营业收入在2025-Q1的运营数据
+2026-04-18 21:24:16,182 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:24:16,183 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '净利润', 'period': '2025-Q1'}
+2026-04-18 21:24:16,183 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:24:16,833 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 21:24:16,833 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到净利润在2025-Q1的运营数据
+2026-04-18 21:24:23,605 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:24:23,605 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业所在行业的市场趋势和竞争格局'}
+2026-04-18 21:24:27,885 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:24:33,694 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 21:24:33,694 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 行业市场规模达5,000亿元，同比增长18.5%，预计全年突破2万亿元，未来三年复合增长率超20%。细分市场中，智能服务和智能制造增长最快，新兴市场如东南亚、中东和拉美成为拓展重点。行业集中度提升，前五大企业市场份额达65%，传统企业与科技企业加速融合，跨界竞争加剧，互联网巨头入局带来新挑战与机遇。技术创新（如人工智能、大数据、物联网）、绿色低碳及国际化成为关键发展方向。
+2026-04-18 21:37:29,733 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:37:29,733 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析企业运营数据和趋势
+2026-04-18 21:37:35,941 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:37:35,941 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营数据分析框架和关键指标'}
+2026-04-18 21:37:41,305 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:37:48,223 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:37:48,223 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营数据分析框架涵盖供应链管理、客户服务、人力资源、总体运营情况及区域与生产效率等维度。关键指标包括：营业收入1.2亿元（同比增长15.3%）、净利润2,100万元（同比增长22.5%）；供应商数量120家（核心20家）、平均采购周期15天、库存周转率8次/年；客户满意度95%、平均响应时间2小时、问题解决率98%；产能利用率85%、良品率98.5%、平均生产周期7天；华东地区销售额占比40%，华北25%，华南15%，西南及其他各10%。
+2026-04-18 21:37:52,639 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 21:37:52,640 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:37:52,640 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 21:37:52,888 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 21:37:52,889 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-03
+2026-04-18 21:37:58,115 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:37:58,116 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '营业收入', 'period': '2025-Q1'}
+2026-04-18 21:37:58,117 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:37:58,796 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 21:37:58,796 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到营业收入在2025-Q1的运营数据
+2026-04-18 21:38:02,982 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:38:02,982 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '净利润', 'period': '2025-Q1'}
+2026-04-18 21:38:02,983 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:38:03,632 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 21:38:03,632 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到净利润在2025-Q1的运营数据
+2026-04-18 21:38:07,071 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:38:07,071 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '产能利用率', 'period': '2025-Q1'}
+2026-04-18 21:38:07,072 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:38:07,781 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 21:38:07,781 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到产能利用率在2025-Q1的运营数据
+2026-04-18 21:38:12,886 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:38:12,886 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营趋势分析方法和预测模型'}
+2026-04-18 21:38:16,651 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:38:21,560 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 21:38:21,560 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营趋势分析方法和预测模型主要依托数字化转型与人工智能技术。企业加速应用云服务、大数据分析、物联网及低代码/无代码平台，提升效率并降低技术门槛；数字孪生技术在制造业中用于优化生产流程。生成式AI、大语言模型和计算机视觉被广泛应用于客户服务、产品设计、市场分析、决策支持及质量控制，助力企业提高决策效率与运营效能。
+2026-04-18 21:38:24,890 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:38:24,890 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '当前企业运营面临的市场挑战和机遇'}
+2026-04-18 21:38:29,245 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:38:35,118 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有15条消息。
+2026-04-18 21:38:35,118 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 当前企业运营面临的市场挑战包括行业集中度提高（前五大企业市场份额达65%）、跨界竞争加剧（互联网巨头进入带来新挑战）以及龙头企业加速扩张（如A企业融资10亿美元、B与C合并后市场份额达35%）。机遇方面，数字化转型加速（云服务、大数据、物联网应用率提升25%，低代码/无代码平台普及）、新兴企业创新产品快速获客（如D企业3个月用户破百万），以及传统企业与科技企业融合形成新优势。
+2026-04-18 21:40:47,692 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:40:47,692 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析企业运营数据和趋势
+2026-04-18 21:40:51,480 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:40:51,481 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营数据和趋势分析'}
+2026-04-18 21:40:57,769 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:41:04,927 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:41:04,928 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营数据显示：产能利用率85%，良品率98.5%，平均生产周期7天；供应链方面有120家供应商（其中核心20家），平均采购周期15天，库存周转率8次/年；客户服务满意度95%，平均响应时间2小时，问题解决率98%；销售区域分布以华东为主（40%），其次为华北（25%）、华南（15%）、西南及其他地区各占10%。趋势上，企业数字化转型加速，云服务、大数据分析、物联网技术应用率同比提升25%，低代码/无代码平台和数字孪生技术逐步普及，助力流程优化与效率提升。
+2026-04-18 21:41:10,688 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_market_trend
+2026-04-18 21:41:10,689 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '制造业', 'period': '2025-Q2'}
+2026-04-18 21:41:10,689 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/000001.SZ
+2026-04-18 21:41:10,908 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票000001的财务指标
+2026-04-18 21:41:10,910 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600519.SZ
+2026-04-18 21:41:11,138 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票600519的财务指标
+2026-04-18 21:41:11,140 - agent - INFO - agent_tools.py:85 - [fetch_financial_ratios]正在调用财务指标API: https://api.zhituapi.com/hs/fin/ratios/600036.SZ
+2026-04-18 21:41:11,367 - agent - INFO - agent_tools.py:90 - [fetch_financial_ratios]成功获取股票600036的财务指标
+2026-04-18 21:41:11,369 - agent - INFO - middleware.py:22 - [tool monitor]工具get_market_trend调用成功
+2026-04-18 21:41:29,974 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 21:41:29,974 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 【制造业行业市场趋势 - 2025-Q2】
+数据来源：智兔数服API
+--------------------------------------------------
+
+【平安银行财务指标 - 2025-Q2】
+----------------------------------------
+净资产收益率：4.9497%
+扣非每股收益：1.18元
+主营收入同比增长：-10.0438%
+净利润同比增长：-3.8989%
+毛利率：-%
+净利率：35.8435%
+资产负债比率：91.318%
+加权净资产收益率：5.25%
+----------------------------------------
+截止日期：20250630
+披露日期：20250823
+
+【贵州茅台财务指标 - 2025-Q2】
+----------------------------------------
+净资产收益率：19.2486%
+扣非每股收益：36.17元
+主营收入同比增长：9.1582%
+净利润同比增长：8.8236%
+毛利率：91.2993%
+净利率：52.5641%
+资产负债比率：14.7549%
+加权净资产收益率：17.89%
+----------------------------------------
+截止日期：20250630
+披露日期：20250813
+
+【招商银行】
+未能获取到财务数据
+2026-04-18 21:41:35,645 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:41:35,646 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '产能利用率', 'period': '2025-Q2'}
+2026-04-18 21:41:35,646 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:41:36,357 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 21:41:36,358 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到产能利用率在2025-Q2的运营数据
+2026-04-18 21:41:39,773 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_operation_data
+2026-04-18 21:41:39,773 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'metric': '良品率', 'period': '2025-Q2'}
+2026-04-18 21:41:39,774 - agent - INFO - middleware.py:22 - [tool monitor]工具get_operation_data调用成功
+2026-04-18 21:41:40,423 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 21:41:40,423 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到良品率在2025-Q2的运营数据
+2026-04-18 21:41:44,723 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_industry_news
+2026-04-18 21:41:44,724 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'industry': '制造业'}
+2026-04-18 21:41:44,724 - agent - INFO - middleware.py:22 - [tool monitor]工具get_industry_news调用成功
+2026-04-18 21:41:45,188 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 21:41:45,189 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 未获取到制造业行业的最新资讯
+2026-04-18 21:47:57,455 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-18 21:47:57,455 - agent - DEBUG - middleware.py:40 - [log_before_model]HumanMessage | 分析企业运营数据和趋势
+2026-04-18 21:48:02,115 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:48:02,115 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营数据分析方法和趋势分析框架'}
+2026-04-18 21:48:10,321 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:48:16,215 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-18 21:48:16,215 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营数据分析涵盖供应链管理（如供应商数量、采购周期、库存周转率）、客户服务（如满意度、响应时间、问题解决率）、人力资源、区域销售分布（华东占40%、华北25%等）及生产效率（产能利用率85%、良品率98.5%、生产周期7天）。趋势分析显示，企业正加速数字化转型，云服务、大数据分析、物联网应用率同比提升25%，低代码/无代码平台和数字孪生技术逐步普及，用于优化流程与提升效率。
+2026-04-18 21:48:19,721 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-04-18 21:48:19,722 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:48:19,722 - agent - INFO - middleware.py:22 - [tool monitor]工具get_user_id调用成功
+2026-04-18 21:48:19,877 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-18 21:48:19,878 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 1003
+2026-04-18 21:48:21,515 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-04-18 21:48:21,515 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-18 21:48:21,516 - agent - INFO - middleware.py:22 - [tool monitor]工具get_current_month调用成功
+2026-04-18 21:48:21,763 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-18 21:48:21,763 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025-11
+2026-04-18 21:48:25,674 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-04-18 21:48:25,675 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1003', 'month': '2025-11'}
+2026-04-18 21:48:25,675 - agent - WARNING - agent_tools.py:362 - [fetch_external_data]未能检索到用户：1003在2025-11的运营数据
+2026-04-18 21:48:25,676 - agent - INFO - middleware.py:22 - [tool monitor]工具fetch_external_data调用成功
+2026-04-18 21:48:25,676 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-18 21:48:25,677 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 
+2026-04-18 21:48:30,907 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:48:30,907 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '企业运营关键绩效指标KPI和数据分析最佳实践'}
+2026-04-18 21:48:36,291 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:48:42,462 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-18 21:48:42,463 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 企业运营关键绩效指标（KPI）包括：营业收入1.2亿元（同比增长15.3%）、净利润2,100万元（同比增长22.5%）、产能利用率85%、良品率98.5%、平均生产周期7天、库存周转率8次/年、客户满意度95%、平均响应时间2小时、问题解决率98%。数据分析最佳实践体现为按业务板块、区域（如华东占销售额40%）及供应链（核心供应商20家、平均采购周期15天）等维度进行结构化指标追踪与绩效评估。
+2026-04-18 21:48:47,706 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-18 21:48:47,707 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '2025年企业数字化转型和运营效率提升趋势'}
+2026-04-18 21:48:51,737 - agent - INFO - middleware.py:22 - [tool monitor]工具rag_summarize调用成功
+2026-04-18 21:48:57,454 - agent - INFO - middleware.py:38 - [log_before_model]即将调用模型，带有13条消息。
+2026-04-18 21:48:57,454 - agent - DEBUG - middleware.py:40 - [log_before_model]ToolMessage | 2025年企业数字化转型加速，云服务、大数据分析和物联网技术应用率同比提升25%；低代码/无代码平台降低技术门槛，提高开发效率；数字孪生技术在制造业普及，优化生产流程。生成式AI广泛应用于客户服务、产品设计和市场分析，大语言模型提升决策效率，计算机视觉深化应用于质量控制与供应链管理以降低运营成本。人工智能、大数据和物联网技术成为企业核心竞争力，推动运营效率持续提升。

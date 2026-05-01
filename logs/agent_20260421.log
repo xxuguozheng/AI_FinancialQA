@@ -1,0 +1,20 @@
+2026-04-21 18:06:21,282 - agent - INFO - logger_handler.py:54 - ================================================================================
+2026-04-21 18:06:21,282 - agent - INFO - logger_handler.py:55 - 🚀 项目启动 - 时间: 2026-04-21 18:06:21
+2026-04-21 18:06:21,283 - agent - INFO - logger_handler.py:56 - 🆔 进程ID: 17328
+2026-04-21 18:06:21,283 - agent - INFO - logger_handler.py:57 - 📁 日志文件: D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\logs\agent_20260421.log
+2026-04-21 18:06:21,283 - agent - INFO - logger_handler.py:58 - ================================================================================
+2026-04-21 18:06:22,063 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\中国银行2023年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,064 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\中国银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,070 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\中国银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,071 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\中国银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,072 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\中国银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,073 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\农业银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,074 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\农业银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,074 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\工商银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,075 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\工商银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,076 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\工商银行2025年半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,076 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\工商银行2025年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,077 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\建设银行2024半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,078 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\建设银行2024年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,079 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\建设银行2025半年报摘要.txt内容已经存在知识库内，跳过
+2026-04-21 18:06:22,079 - agent - INFO - vector_store.py:74 - [加载知识库]D:\Move_from_C\文档\VibeCodeing项目策划\计算机设计大赛\智能金融运营分析系统\data\建设银行2025年报摘要.txt内容已经存在知识库内，跳过

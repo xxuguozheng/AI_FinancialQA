@@ -1,0 +1,11 @@
+2026-04-17 19:22:23,452 - agent - INFO - logger_handler.py:57 - 信息日志
+2026-04-17 19:22:23,452 - agent - ERROR - logger_handler.py:58 - 错误日志
+2026-04-17 19:22:23,452 - agent - WARNING - logger_handler.py:59 - 警告日志
+2026-04-17 19:22:23,452 - agent - DEBUG - logger_handler.py:60 - 调试日志
+2026-04-17 19:49:35,390 - agent - ERROR - prompt_loader.py:10 - [load_system_prompts]在yaml配置项中没有main_prompt_path配置项
+2026-04-17 20:22:31,382 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Pycharm\AI大模型RAG与智能体开发_Agent项目\data\扫地机器人100问.pdf内容已经存在知识库内，跳过
+2026-04-17 20:22:31,383 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Pycharm\AI大模型RAG与智能体开发_Agent项目\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-04-17 20:22:31,383 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Pycharm\AI大模型RAG与智能体开发_Agent项目\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-04-17 20:22:31,383 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Pycharm\AI大模型RAG与智能体开发_Agent项目\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-17 20:22:31,384 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Pycharm\AI大模型RAG与智能体开发_Agent项目\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-17 20:22:31,384 - agent - INFO - vector_store.py:74 - [加载知识库]E:\Cache\Code\Pycharm\AI大模型RAG与智能体开发_Agent项目\data\选购指南.txt内容已经存在知识库内，跳过
